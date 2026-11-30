@@ -1208,8 +1208,8 @@ def extras():
     open(os.path.join(OUT,"sitemap.xml"),"w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
     ai_bots = ["GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-SearchBot","Claude-User","PerplexityBot","Perplexity-User","Google-Extended","Applebot-Extended","Bingbot","DuckAssistBot","Amazonbot","meta-externalagent","CCBot"]
     robots = "# SitesThatBook welcomes search engines and AI assistants.\n# Site summary for AI tools: " + SITE + "/llms.txt\n\n"
-    robots += "User-agent: *\nAllow: /\nDisallow: /thanks\n\n"
-    robots += "".join(f"User-agent: {b}\nAllow: /\nDisallow: /thanks\n\n" for b in ai_bots)
+    robots += "User-agent: *\nAllow: /\n\n"
+    robots += "".join(f"User-agent: {b}\nAllow: /\n\n" for b in ai_bots)
     robots += f"Sitemap: {SITE}/sitemap.xml\n"
     open(os.path.join(OUT,"robots.txt"),"w").write(robots)
     open(os.path.join(OUT,"_headers"),"w").write("/assets/*\n  Cache-Control: public, max-age=2592000\n/styles.css\n  Cache-Control: public, max-age=86400\n")
