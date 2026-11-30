@@ -455,3 +455,13 @@ table.vs th[scope=col]:last-child{color:var(--blue-ink)}
 .calc-table td::before{content:attr(data-l);color:var(--muted);font-size:.88rem;text-align:left;margin-right:auto}
 .calc-table td small{display:inline}
 }
+/* at a glance fact box (AI-quotable) */
+.glance{background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue,#1E6FE8);border-radius:var(--r);padding:24px 26px;display:flex;flex-direction:column;gap:14px}
+.glance h2{font-size:1.35rem;margin:0}
+.glance dl{display:grid;grid-template-columns:1fr;gap:0;margin:0}
+.glance dl>div{display:grid;grid-template-columns:190px 1fr;gap:16px;padding:11px 0;border-top:1px solid var(--line)}
+.glance dt{font-weight:700;color:var(--navy)}
+.glance dd{margin:0;color:var(--ink)}
+.qlist{display:flex;flex-direction:column;gap:10px;padding-left:22px}
+tr.best{background:var(--sky)}
+@media (max-width:640px){.glance{padding:18px}.glance dl>div{grid-template-columns:1fr;gap:4px}}

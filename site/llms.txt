@@ -1,6 +1,6 @@
 # SitesThatBook
 
-> SitesThatBook builds done-for-you websites for US home service businesses: HVAC, plumbing, roofing, electrical, garage door, landscaping, cleaning, pest control, painting and pressure washing. Websites go live 48 hours after the client fills an onboarding form. Pricing is $349 setup and $99 per month with hosting, SSL, 2 content updates, 2 SEO blog posts and a monthly traffic report included. No contracts. If the client does not love the site on the launch call and it cannot be fixed on the call, the setup fee is refunded.
+> SitesThatBook builds done-for-you websites for US home service businesses: HVAC, plumbing, roofing, electrical, garage door, landscaping and lawn care, cleaning, pest control, painting, pressure washing and general contractors. Websites go live 48 hours after the client fills an onboarding form. Pricing is $349 setup and $99 per month with hosting, SSL, 2 content updates, 2 SEO blog posts and a monthly traffic report included. No contracts. If the client does not love the site on the launch call and it cannot be fixed on the call, the setup fee is refunded.
 
 Add-on plans: Get Found ($248/month total with Launch, +$149) adds Google Business Profile setup, 5 posts a month, automated review requests and local citations. Get Booked ($747/month total including Launch and Get Found, ad spend separate) adds managed Google Ads, a CRM with instant lead follow up and missed call text back.
 
@@ -40,6 +40,7 @@ Contact: +1 307-218-7725, info@sitesthatbook.com, 30 N Gould St, Sheridan, WY 82
 - [Contractor website cost calculator](https://www.sitesthatbook.com/contractor-website-cost-calculator)
 
 ## Comparisons
+- [Contractor website services compared: 5 types, cost and launch time](https://www.sitesthatbook.com/contractor-website-services-compared)
 - [Done for you vs DIY builder vs agency](https://www.sitesthatbook.com/done-for-you-vs-website-builder)
 - [Jobber Website vs SitesThatBook for Contractors](https://www.sitesthatbook.com/compare/sitesthatbook-vs-jobber-website)
 - [Housecall Pro Website vs SitesThatBook](https://www.sitesthatbook.com/compare/sitesthatbook-vs-housecall-pro-website)

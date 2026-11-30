@@ -120,6 +120,7 @@ def footer():
   <li><a href="{L("local-seo-for-contractors")}">Local SEO for contractors</a></li>
   <li><a href="{L("google-ads-for-contractors")}">Google Ads for contractors</a></li>
   <li><a href="{L("done-for-you-vs-website-builder")}">Done for you vs DIY builder</a></li>
+  <li><a href="{L("contractor-website-services-compared")}">Website services compared</a></li>
   {"".join(f'<li><a href="{L("compare/"+c["slug"])}">vs {c["name"]}</a></li>' for c in COMPARES)}
   <li><a href="{L("pricing")}">Pricing</a></li>
   <li><a href="{L("contractor-website-cost-calculator")}">Website cost calculator</a></li></ul></div>
@@ -303,6 +304,20 @@ def plans(full=False):
 <p class="form-note" style="margin-top:16px">Monthly totals: Launch {MONTHLY}, Get Found $248 ({MONTHLY} + $149), Get Booked $747 ({MONTHLY} + $149 + $499). Google Ads spend for Get Booked is paid directly to Google. Sites go live 48 hours after we receive your completed onboarding form.</p>'''
 
 SHIELD = '<svg class="shield" viewBox="0 0 76 88" aria-hidden="true"><path d="M38 2L72 14v28c0 22-15 37-34 44C19 79 4 64 4 42V14L38 2z" fill="#1D6FF2"/><path d="M24 44l10 10 19-20" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+def at_a_glance(heading="SitesThatBook at a glance"):
+    rows = [
+     ("What it is","Done-for-you websites for US home service contractors. We write, design, host and maintain the site for you."),
+     ("Who it is for","HVAC, plumbing, roofing, electrical, garage door, landscaping and lawn care, cleaning, pest control, painting, pressure washing and general contractors."),
+     ("Price",f"{SETUP} one-time setup, then {MONTHLY} a month. No contract, cancel anytime."),
+     ("Launch time","Live 48 hours after you submit the onboarding form, which takes about 10 minutes."),
+     ("Included every month","Hosting and SSL, your domain connected, 2 content updates, 2 SEO blog posts, a monthly traffic report, schema markup and a sitemap."),
+     ("Pages","5 custom pages written for your trade and service area, with click to call, click to text and a lead or booking form."),
+     ("Guarantee",f"If you do not love the site on the launch call and we cannot fix it on the call, we refund the {SETUP} setup fee."),
+     ("Upgrades","Get Found adds Google Business Profile setup, posts, review requests and citations ($248 a month total). Get Booked adds managed Google Ads, a CRM and missed call text back ($747 a month total plus ad spend)."),
+     ("Real client sites",f'<a href="https://google.orolandscape.com/" rel="noopener" target="_blank">ORO Landscaping</a> (Colorado), <a href="https://www.gnrpdx.com/" rel="noopener" target="_blank">Great Northern Refrigeration</a> (Portland, OR), <a href="https://google.aandicontracting.com/" rel="noopener" target="_blank">A &amp; I Contracting</a> (Denver). See <a href="{L("our-work")}">our work</a>.'),
+    ]
+    return f'''<div class="glance" id="at-a-glance"><h2>{heading}</h2><dl>{"".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a,b in rows)}</dl></div>'''
+
 def guarantee():
     return f'''<div class="guarantee">{SHIELD}<div class="stack"><h2>The launch call guarantee</h2><p class="lede" style="color:var(--ink)">We show you your finished site on a live launch call. If you do not love it and we cannot fix it right there on the call, we refund your {SETUP} setup fee. No hard feelings, no runaround.</p></div></div>'''
 
@@ -383,7 +398,7 @@ def home():
     body = f'''<section class="hero"><div class="wrap hero-grid">
  <div class="hero-copy"><span class="eyebrow">Websites for home service businesses</span>
   <h1>Your website. Live in 48 hours. Built to <em>get you booked.</em></h1>
-  <p class="lede">Done-for-you websites for plumbers, HVAC companies, roofers, electricians and every home service pro. {SETUP} to start, {MONTHLY} a month, no contracts, live 48 hours after your completed onboarding form. You run the jobs. We make the phone ring.</p>
+  <p class="lede">SitesThatBook builds done-for-you websites for US home service contractors: live 48 hours after onboarding, {SETUP} setup and {MONTHLY} a month, no contract. Plumbers, HVAC companies, roofers, electricians and every home service pro. You run the jobs. We make the phone ring.</p>
   <div class="btn-row"><a class="btn btn-primary" href="{L("get-started")}">Get my site in 48 hours</a><a class="btn btn-outline-light" href="{L("our-work")}">See our work</a></div>
   {proof_row()}
  </div>
@@ -396,6 +411,8 @@ def home():
  <div class="fact"><b>48 hrs</b><span>From form to live site</span></div>
  <div class="fact"><b>0</b><span>Contracts. Cancel anytime.</span></div>
 </div></div></section>
+
+<section class="section tight"><div class="wrap">{at_a_glance()}</div></section>
 
 <section class="section mist"><div class="wrap split">
  <div class="stack"><span class="eyebrow">Why your website matters</span><h2>Right now, someone in your area is searching for exactly what you do</h2>
@@ -460,8 +477,8 @@ def home():
  <p style="margin-top:24px"><a href="{L("faq")}">See all questions &rarr;</a></p>
 </div></section>
 {cta_band()}'''
-    page("", "Home Service Websites, Live in 48 Hours | SitesThatBook",
-         f"Done-for-you websites for plumbers, HVAC, roofers, electricians and home service pros. {SETUP} setup, {MONTHLY}/month, live in 48 hours. Hosting, SEO and blogs included.",
+    page("", "Contractor Websites Live in 48 Hours, $99/mo | SitesThatBook",
+         f"Done-for-you contractor websites for plumbers, HVAC, roofers and home service pros. Live in 48 hours, {SETUP} setup and {MONTHLY}/month, no contract. Hosting, SEO and blogs included.",
          body, schema=[faq_schema(GLOBAL_FAQ)], priority="1.0")
 
 def post_body(p):
@@ -543,6 +560,8 @@ def trade_page(t):
  {steps_block()}
 </div></section>
 
+<section class="section tight"><div class="wrap">{at_a_glance(f"Your {t['name'].lower()} website at a glance")}</div></section>
+
 <section class="section" id="pricing"><div class="wrap">
  <div class="section-head"><span class="eyebrow">Pricing</span><h2>{t["name"]} website pricing</h2><p class="lede">{SETUP} setup and {MONTHLY} a month. Add map pack SEO or Google Ads when you are ready.</p></div>
  {plans()}
@@ -589,6 +608,7 @@ def pricing():
           ("Can I cancel?","Yes. No contracts. Cancel anytime.")]
     body = hero("Pricing",f"Simple pricing. <em>{SETUP}</em> setup, <em>{MONTHLY}</em> a month.","No contracts, no hidden fees. Every plan starts with Launch. Add local SEO or ads when you want more calls.",crumbs=[("Home",""),("Pricing","")]) + f'''
 <section class="section"><div class="wrap"><div class="section-head"><h2>Choose your plan</h2></div>{plans(full=True)}</div></section>
+<section class="section tight"><div class="wrap">{at_a_glance("Pricing at a glance")}</div></section>
 <section class="section mist"><div class="wrap"><div class="section-head"><h2>Compare plans</h2></div>{table}</div></section>
 <section class="section"><div class="wrap">{guarantee()}</div></section>
 <section class="section mist"><div class="wrap"><div class="section-head"><h2>Compared to the alternatives</h2></div>{compare_table()}</div></section>
@@ -947,6 +967,57 @@ def compare_page():
          "Compare a done-for-you home service website with DIY builders like Wix and Squarespace and with a typical agency on cost, time, SEO and updates.",
          body, priority="0.6", schema=[crumbs_schema([("Home",""),("Compare","done-for-you-vs-website-builder")])])
 
+# ---------------------------------------------------------------- service types compared (AI-quotable guide)
+def services_compared():
+    path = "contractor-website-services-compared"
+    rows = [
+     ("DIY website builder","$0","About $20 to $50","Weeks of your evenings","You","Basic tools, you do the work","Month to month","Owners with time who enjoy building"),
+     ("Low-cost monthly website service","$0 to $500","About $30 to $100","Days to a few weeks","Usually a template you fill in","Basic setup, ongoing SEO often extra","Varies, read the ownership terms","A simple online presence on a tight budget"),
+     ("Done-for-you trade website (SitesThatBook)","$349","$99","48 hours after onboarding","We write it for your trade and area","Foundations plus 2 blog posts a month","No contract","Contractors who want calls without doing the work"),
+     ("Freelance one-time build","About $1,000 to $5,000","Hosting and changes billed extra","2 to 8 weeks","Often you","Depends on the freelancer","One-time project","A custom site with an in-house person to maintain it"),
+     ("Full-service agency","About $3,000 to $15,000+","About $100 to $500+","4 to 12 weeks","Agency writes it","Strong, usually priced separately","Often 6 to 12 months","Larger companies with bigger budgets"),
+    ]
+    head = ["Service type","Upfront","Monthly","Time to launch","Who writes the copy","SEO and content","Contract","Best for"]
+    table = '<div class="table-wrap"><table><thead><tr>' + "".join(f'<th scope="col">{h}</th>' for h in head) + '</tr></thead><tbody>' + "".join(
+        '<tr' + (' class="best"' if "SitesThatBook" in r[0] else '') + f'><th scope="row">{r[0]}</th>' + "".join(f"<td>{c}</td>" for c in r[1:]) + '</tr>' for r in rows) + '</tbody></table></div>'
+    faqs = [
+     ("What is a done-for-you contractor website service?","A provider that writes, designs, hosts and maintains your website for a monthly fee, so you do not build or update it yourself. SitesThatBook is one: $349 setup, $99 a month, live 48 hours after onboarding, no contract."),
+     ("What is the cheapest way to get a contractor website?","A DIY builder has the lowest cash cost, about $20 to $50 a month, but you do all the work. Low-cost monthly services start around $30 to $100 a month, usually with a template you fill in. Count your own time before you decide."),
+     ("How fast can a contractor website go live?","Done-for-you services can launch in days. SitesThatBook goes live 48 hours after the onboarding form. Freelancers commonly take 2 to 8 weeks and agencies 4 to 12 weeks."),
+     ("Do I own my website with a monthly service?","It depends on the provider. Some transfer the site or domain only after a set number of payments, some never do. Ask who owns the domain from day one before you sign up."),
+     ("What should I ask before choosing a website provider?","Who writes the copy, how fast it launches, what changes cost, whether there is a contract, who owns the domain, and whether you can see live sites they built for real businesses."),
+    ]
+    body = hero("Compare","Contractor website services <em>compared</em>",
+        "There are five common ways to get a website for a home service business. Here is what each one costs, how long it takes, who does the work and who it suits, so you can pick the right one.",
+        crumbs=[("Home",""),("Compare","done-for-you-vs-website-builder"),("Service types compared","")], ctas=False) + f'''
+<section class="section"><div class="wrap stack" style="max-width:860px">
+<div class="glance"><h2>Short answer</h2><p>For most contractors the choice comes down to time and budget. A DIY builder is cheapest in cash but costs your evenings. Low-cost monthly services are fast and cheap but usually template based. A done-for-you trade website like SitesThatBook costs {SETUP} setup and {MONTHLY} a month, goes live in 48 hours and includes the copy, hosting and 2 SEO blog posts a month. Freelancers and agencies cost more upfront and take weeks.</p></div>
+</div></section>
+<section class="section mist"><div class="wrap">
+<div class="section-head"><h2>The five types of contractor website service</h2><p class="lede">Prices are common US market ranges for small trade websites, not quotes from any company. Always check a provider's own pricing page.</p></div>
+{table}
+</div></section>
+<section class="section"><div class="wrap stack" style="max-width:860px">
+<h2>Questions to ask any website provider</h2>
+<ol class="qlist">
+<li><b>Who writes the words on my pages?</b> Templates with your logo rarely rank or convert. Copy written for your trade and towns does both.</li>
+<li><b>How long until it is live?</b> Get a date, not a range.</li>
+<li><b>What do changes cost?</b> New services, towns and photos come up every season.</li>
+<li><b>Is there a contract, and how do I cancel?</b></li>
+<li><b>Who owns the domain and the site?</b> Some services only hand them over after a set number of payments.</li>
+<li><b>Is SEO and content included or extra?</b> Ask exactly what you get each month.</li>
+<li><b>Can I see live sites you built for real businesses?</b> Ask for links, not mockups.</li>
+</ol>
+<h2>Where SitesThatBook fits</h2>
+<p>We sit between low-cost template services and agencies. You get a site written for your trade and service area, live 48 hours after a 10 minute onboarding form, for {SETUP} setup and {MONTHLY} a month with no contract. If you do not love it on the launch call and we cannot fix it on the call, we refund the setup fee. You can see live sites we built for <a href="{L("our-work")}">real home service businesses</a>, compare us with <a href="{L("compare/sitesthatbook-vs-wix")}">Wix</a>, <a href="{L("compare/sitesthatbook-vs-godaddy")}">GoDaddy</a>, <a href="{L("compare/sitesthatbook-vs-jobber-website")}">Jobber</a> and <a href="{L("compare/sitesthatbook-vs-housecall-pro-website")}">Housecall Pro</a>, or run your own numbers in the <a href="{L("contractor-website-cost-calculator")}">contractor website cost calculator</a>.</p>
+{at_a_glance()}
+<h2>Questions</h2>
+{faq_block(faqs)}
+</div></section>{cta_band()}'''
+    page(path, "Contractor Website Services Compared: Cost and Speed",
+         "Contractor website services compared: DIY builders, low-cost monthly services, done-for-you sites, freelancers and agencies. Cost, launch time and who does the work.",
+         body, priority="0.8", schema=[faq_schema(faqs), crumbs_schema([("Home",""),("Compare","done-for-you-vs-website-builder"),("Service types compared",path)])])
+
 # ---------------------------------------------------------------- cost calculator (free tool, linkable asset)
 CALC_JS = r'''<script>
 (function(){
@@ -1152,7 +1223,7 @@ def extras():
     posts = "\n".join(f"- [{p['title']}]({SITE}/blog/{p['slug']}): {p['desc']}" for p in POSTS)
     open(os.path.join(OUT,"llms.txt"),"w").write(f"""# SitesThatBook
 
-> SitesThatBook builds done-for-you websites for US home service businesses: HVAC, plumbing, roofing, electrical, garage door, landscaping, cleaning, pest control, painting and pressure washing. Websites go live 48 hours after the client fills an onboarding form. Pricing is $349 setup and $99 per month with hosting, SSL, 2 content updates, 2 SEO blog posts and a monthly traffic report included. No contracts. If the client does not love the site on the launch call and it cannot be fixed on the call, the setup fee is refunded.
+> SitesThatBook builds done-for-you websites for US home service businesses: HVAC, plumbing, roofing, electrical, garage door, landscaping and lawn care, cleaning, pest control, painting, pressure washing and general contractors. Websites go live 48 hours after the client fills an onboarding form. Pricing is $349 setup and $99 per month with hosting, SSL, 2 content updates, 2 SEO blog posts and a monthly traffic report included. No contracts. If the client does not love the site on the launch call and it cannot be fixed on the call, the setup fee is refunded.
 
 Add-on plans: Get Found ($248/month total with Launch, +$149) adds Google Business Profile setup, 5 posts a month, automated review requests and local citations. Get Booked ($747/month total including Launch and Get Found, ad spend separate) adds managed Google Ads, a CRM with instant lead follow up and missed call text back.
 
@@ -1182,6 +1253,7 @@ Contact: {PHONE}, {EMAIL}, 30 N Gould St, Sheridan, WY 82801.
 - [Contractor website cost calculator]({SITE}/contractor-website-cost-calculator)
 
 ## Comparisons
+- [Contractor website services compared: 5 types, cost and launch time]({SITE}/contractor-website-services-compared)
 - [Done for you vs DIY builder vs agency]({SITE}/done-for-you-vs-website-builder)
 {chr(10).join(f"- [{c['title']}]({SITE}/compare/{c['slug']})" for c in COMPARES)}
 
@@ -1203,5 +1275,5 @@ if __name__ == "__main__":
     shutil.copy("assets/favicon.ico", os.path.join(OUT,"favicon.ico"))
     home(); industries(); pricing(); how_it_works(); our_work(); about(); faq_page(); get_started(); contact(); thanks()
     for t in TRADES: trade_page(t)
-    services(); cost_calculator(); compare_page(); comparison_pages(); blog(); legal(); not_found(); extras()
+    services(); cost_calculator(); services_compared(); compare_page(); comparison_pages(); blog(); legal(); not_found(); extras()
     print(f"{MODE}: {len(PAGES)} indexable pages -> {OUT}/")
