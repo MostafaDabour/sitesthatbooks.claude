@@ -1,5 +1,86 @@
 POSTS = [
 {
+ "slug":"best-roofing-website-designs","date":"2026-11-30",
+ "tag":"Website tips",
+ "read":6,
+ "title":"Best Roofing Website Designs: What Top Sites Do Differently",
+ "h1":"The <em>best roofing website designs</em>: what the top sites do differently",
+ "desc":"What the best roofing website designs do differently: clear first screens, material pages, local project photos, a simple process and fast mobile pages.",
+ "answer":"The best roofing website designs are not the flashiest. They tell a homeowner in one screen what you do and where, split the site into clear paths for repairs, replacements and each roofing material, tie every project photo to a real town, and walk through the job from inspection to cleanup. They also load fast on a phone and keep one clear next step on every page.",
+ "toc":[("best","What makes the best roofing website designs stand out?"),("firstscreen","What does the first screen of a top roofing site show?"),("paths","How do the best roofing sites organize their services?"),("photos","How do top roofing sites use project photos differently?"),("process","Why do the best roofing websites explain the job day by day?"),("speed","Do fancy effects make a roofing website better?"),("score","How can you score your own roofing website design?")],
+ "faqs":[("Should I copy the design of a roofing website I like?","Borrow ideas, not the site. Notice what makes a site easy to use, such as how fast you find the phone number or how clearly the services are split, and apply that to your own company. Copying another roofer's text or photos can cause search and legal problems, and it hides the details that make your company different."),
+  ("How often should a roofing website be redesigned?","There is no fixed schedule. A site that loads fast, works well on a phone and gets regular updates, like new project photos and reviews, can serve you for years. A redesign makes sense when the site is slow, hard to update, missing key pages or no longer matches the work you do.")],
+ "body":"""
+<p>Search for the best roofing website designs and you will find plenty of galleries full of drone shots, sliders and bold fonts. Looks matter, but they are not what separates a roofing site that books inspections from one that just sits there. The sites that work best share a handful of habits that have more to do with how a nervous homeowner reads a page than with style. This guide breaks down what the top roofing sites do differently and gives you a simple way to score your own.</p>
+
+<h2 id="best">What makes the best roofing website designs stand out?</h2>
+<p>The best roofing website designs are built around one person: a homeowner who has never hired a roofer, is about to spend a lot of money and does not want to get burned. Everything on the site is there to answer that person's questions in order. Who are you? Do you work near me? Have you done roofs like mine? What happens if I call?</p>
+<p>Average roofing sites tend to answer those questions too, just slowly and out of order. The phone number is small, the service area is hidden on the contact page and the project gallery has no captions. None of these is a big mistake on its own. Together they make the homeowner work harder than they will on the next roofer's site.</p>
+
+<h2 id="firstscreen">What does the first screen of a top roofing site show?</h2>
+<p>On a phone, the first screen is all many visitors ever see before they decide to stay or leave. Strong roofing sites use that space for four things:</p>
+<ol>
+<li><b>A headline that says what and where.</b> Something like "Roof Repair and Replacement in the Tulsa Area" beats a slogan about quality and integrity, because it tells the visitor they are in the right place.</li>
+<li><b>One main action.</b> Usually "Request a Free Inspection", paired with a tap to call button. Not five competing buttons.</li>
+<li><b>A quick trust line.</b> Years in business, licensed and insured, or your Google rating, if those are true for you.</li>
+<li><b>A real photo.</b> Your crew on a roof or a finished home in your area, not a stock image of a generic house.</li>
+</ol>
+<p>Everything else, from your story to your full gallery, can wait further down the page.</p>
+
+<h2 id="paths">How do the best roofing sites organize their services?</h2>
+<p>Weaker sites list everything on one services page. Stronger ones give each type of job its own clear path, because the homeowner with a small leak and the homeowner planning a full replacement want very different information. A typical layout for a residential roofer looks like this:</p>
+<ul>
+<li><b>Roof repair</b>, focused on speed, common problems and what a repair visit includes.</li>
+<li><b>Roof replacement</b>, focused on the process, options and what affects the cost.</li>
+<li><b>Material pages</b> for the materials you really install, such as asphalt shingles, metal or tile. Each one explains how the material looks, how long it tends to last and who it suits.</li>
+<li><b>Gutters, siding or skylights</b>, only if you do that work.</li>
+<li><b>Commercial roofing</b> on its own page, if you offer it, so it does not confuse homeowners.</li>
+</ul>
+<p>This structure helps visitors and helps Google match each search to the right page. Material pages in particular are something many roofing sites skip, and they catch homeowners who already know what they want. For more on page counts, see <a href="/blog/how-many-pages-contractor-website">how many pages a contractor website needs</a>.</p>
+
+<h2 id="photos">How do top roofing sites use project photos differently?</h2>
+<p>Almost every roofer has a gallery. The difference is in how the photos are used:</p>
+<ul>
+<li><b>Every photo has a caption</b> with the material and the town, like "Standing seam metal roof in Broken Arrow." A caption turns a nice picture into local proof.</li>
+<li><b>Photos sit next to the matching service.</b> Metal roof photos on the metal roofing page, repair photos on the repair page, not all of them in one gallery nobody opens.</li>
+<li><b>Before and after pairs</b> show the problem you solved.</li>
+<li><b>Short job notes</b> from real projects, two or three sentences on what the homeowner needed and what you did, used only with permission.</li>
+<li><b>Images are sized for the web</b>, so a page full of photos still loads quickly on mobile data.</li>
+</ul>
+<p>If you have a stack of photos on your phone from past jobs, that is often the most valuable design material you own.</p>
+
+<h2 id="process">Why do the best roofing websites explain the job day by day?</h2>
+<p>Most homeowners have no idea what a roof replacement looks like from their side. Will they need to be home? What about the noise, the driveway, the nails in the lawn? The best roofing sites answer this with a short process section, often as numbered steps:</p>
+<ol>
+<li>Free inspection and photos of what you found</li>
+<li>A written estimate with the options explained</li>
+<li>Scheduling, material delivery and what to move out of the way</li>
+<li>Tear off and install day, with how long it usually takes</li>
+<li>Cleanup, final walkthrough and warranty paperwork</li>
+</ol>
+<p>This section does quiet but important work. It shows you have done this many times, it sets expectations before the first call and it makes the estimate request feel like a small, safe step instead of a commitment.</p>
+
+<h2 id="speed">Do fancy effects make a roofing website better?</h2>
+<p>Usually not. Auto playing video backgrounds, big sliders and heavy animations look impressive on a desktop in an office. On a phone with one bar of signal, they make the page slow and push the phone number further away. Many of the strongest roofing sites look plain next to the flashy ones in design galleries, and that is part of why they work.</p>
+<p>A good test is to load your site on your own phone, away from Wi Fi, and count how long it takes before you can tap to call. If you are waiting, homeowners are too. A fast, clean site also helps your <a href="/local-seo-for-contractors">local SEO for contractors</a> work, since a page that frustrates visitors is unlikely to hold its place in search.</p>
+
+<h2 id="score">How can you score your own roofing website design?</h2>
+<p>Open your site on a phone and answer each question with a yes or no:</p>
+<ul>
+<li>Can a stranger tell what you do and where within five seconds?</li>
+<li>Is there a tap to call button visible on every screen?</li>
+<li>Do repairs, replacements and each material you install have their own page or clear section?</li>
+<li>Does every project photo say what it is and which town it is in?</li>
+<li>Is there a step by step explanation of how a job works?</li>
+<li>Is your service area listed in plain text?</li>
+<li>Does the estimate form ask only for what you need to call back?</li>
+<li>Does the site load fast on mobile data?</li>
+</ul>
+<p>Every "no" is a fix worth making. For a deeper look at proof, warranties and financing, read <a href="/blog/roofing-website-design">what makes a roofing website win estimates</a>.</p>
+<p>If you would rather have it done for you, our <a href="/roofing-websites">roofing website design</a> service builds these habits in from day one: a clear first screen, service and material pages, captioned project galleries and a short inspection form, written for your company. It is part of our wider <a href="/home-service-website-design">contractor website design</a> work. Plans start at $349 setup and $99 a month with no contracts, and most sites are live 48 hours after the onboarding form. See the details on our <a href="{PRICING}">pricing page</a> or <a href="{GET}">get started here</a>.</p>
+"""
+},
+{
  "slug":"plumbing-website-drain-sewer-jobs","date":"2026-11-27",
  "tag":"Website tips",
  "read":6,
