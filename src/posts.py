@@ -1,5 +1,87 @@
 POSTS = [
 {
+ "slug":"contractor-website-examples","date":"2026-12-02",
+ "tag":"Website tips",
+ "read":6,
+ "title":"Contractor Website Examples: What the Best Have in Common",
+ "h1":"<em>Contractor website examples</em>: what the best ones have in common",
+ "desc":"Contractor website examples from three real home service sites, and the shared habits behind them: a clear first screen, a short form and local proof.",
+ "answer":"The best contractor website examples look different from each other but share the same habits. They say what the company does and where in the first screen, put a call button and a short form right there, show trust signals like licensing and reviews early, give each service its own section with real photos, and list the towns they serve in plain text.",
+ "toc":[("common","What do good contractor website examples have in common?"),("oro","Example 1: how does a landscaping site lead with the consultation?"),("gnr","Example 2: how does an HVAC site handle emergency calls?"),("ai","Example 3: how does a remodeling site build trust fast?"),("skip","What do the best contractor websites leave out?"),("use","How should you use contractor website examples for your own site?")],
+ "faqs":[("Can I copy a contractor website example I like?","Use examples for ideas about layout and order, not for words or photos. Copying another company's text can hurt you in search and can cause legal trouble, and it hides what makes your business different. Notice why a page is easy to use, then apply that idea with your own services, photos and service area."),
+  ("Do contractor websites need to look fancy to get calls?","No. The examples that work best are usually simple: a clear headline, a visible phone number, a short form and real photos. Heavy animations and sliders tend to slow pages down on phones, where most homeowners are searching. A clean site that loads fast and answers questions in order usually beats a flashy one.")],
+ "body":"""
+<p>When you are planning a new site, looking at contractor website examples is one of the fastest ways to figure out what you want. The trouble is that most design galleries focus on looks. A home service website has a simpler job than that: get a homeowner or property manager to call or fill out a form. Below are three real sites we built for contractors in different trades, what each one does on purpose, and the habits they share that you can apply to your own business.</p>
+
+<h2 id="common">What do good contractor website examples have in common?</h2>
+<p>Strip away the colors and logos and the strongest contractor sites follow the same pattern. Almost all of them do these six things:</p>
+<ol>
+<li><b>Say what and where in the first screen.</b> A visitor should know your trade and your area within a few seconds.</li>
+<li><b>Offer one clear next step.</b> A tap to call button and a short estimate or quote form, visible without scrolling.</li>
+<li><b>Show trust early.</b> Licensing, insurance, years in business, reviews or badges, placed near the top instead of buried on an about page.</li>
+<li><b>Give each service its own space.</b> A card, a section or a page per service, so visitors find their job fast.</li>
+<li><b>Use real photos.</b> Your crew and your finished work, not stock images.</li>
+<li><b>Name the service area in plain text.</b> The towns and cities you cover, written out, which helps both visitors and search engines.</li>
+</ol>
+<p>The three examples below each lean on these habits in a way that fits their trade.</p>
+
+<h2 id="oro">Example 1: how does a landscaping site lead with the consultation?</h2>
+<p><a href="https://google.orolandscape.com/" rel="noopener" target="_blank">ORO Landscaping</a> designs and builds outdoor living spaces in the Denver and Boulder area of Colorado, from paver patios and fire features to outdoor kitchens and turf. These are bigger, planned projects, so the site is built around starting a conversation.</p>
+<ul>
+<li><b>A 3 step consultation form sits right under the headline.</b> Breaking the form into short steps makes a large project feel like an easy first move.</li>
+<li><b>Click to call and free consultation buttons</b> give two ways in for people who prefer the phone.</li>
+<li><b>A trust strip</b> with their rating, reviews, BBB badge and years of experience sits near the top.</li>
+<li><b>A gallery of real completed projects, sorted by category,</b> does the selling. For design and build work, homeowners want to see what is possible before they call.</li>
+</ul>
+<p>The lesson for any trade with larger jobs: lower the effort of the first step and let your own project photos carry the weight.</p>
+
+<h2 id="gnr">Example 2: how does an HVAC site handle emergency calls?</h2>
+<p><a href="https://www.gnrpdx.com/" rel="noopener" target="_blank">Great Northern Refrigeration</a> handles commercial, supermarket, residential and industrial HVAC and refrigeration across the Portland, Oregon metro. A lot of their work is urgent, so the site is built for speed.</p>
+<ul>
+<li><b>Call and free quote buttons are pinned to the top</b> of the page, so they are always one tap away.</li>
+<li><b>A 24/7 emergency banner and same day service message</b> answer the first question an anxious caller has.</li>
+<li><b>A free quote form appears in the first screen</b> for people who are not in a rush.</li>
+<li><b>Services are split by customer type,</b> so a supermarket manager and a homeowner each find their path quickly.</li>
+<li><b>A service area list</b> names the cities they cover, including Portland, Salem, Eugene and Vancouver.</li>
+</ul>
+<p>The lesson for plumbers, electricians, garage door companies and anyone else who takes emergency calls: make the phone number impossible to miss and say plainly when you are available.</p>
+
+<h2 id="ai">Example 3: how does a remodeling site build trust fast?</h2>
+<p><a href="https://google.aandicontracting.com/" rel="noopener" target="_blank">A &amp; I Contracting</a> is a family owned remodeling contractor serving the Denver metro since 2004. Remodeling means letting a crew into your home for weeks, so trust comes first.</p>
+<ul>
+<li><b>Licensed, insured, BBB accredited and family owned since 2004</b> all appear in the first screen.</li>
+<li><b>Free estimate and call buttons sit in the hero,</b> right next to those trust points.</li>
+<li><b>A bold black and white look</b> matches their existing brand, so the site feels like the same company people see on trucks and signs.</li>
+<li><b>A limited time offer banner</b> gives visitors a reason to reach out now instead of later.</li>
+<li><b>Every service has its own card and photo,</b> from full remodels and kitchens and baths to basements and plumbing.</li>
+</ul>
+<p>The lesson for general contractors, painters and roofers: put your credentials where people look first, and make the site match the brand customers already know.</p>
+
+<h2 id="skip">What do the best contractor websites leave out?</h2>
+<p>What a site leaves off matters as much as what it includes. Good contractor website examples tend to skip:</p>
+<ul>
+<li><b>Auto playing video and big sliders</b> that slow the page on a phone and push the call button down.</li>
+<li><b>Long company history on the home page.</b> A short line of credibility up top does more than five paragraphs.</li>
+<li><b>Forms with ten fields.</b> Name, phone, the job and the town is usually enough to call someone back.</li>
+<li><b>Vague slogans</b> like "Quality You Can Trust" in place of a headline that says what you do and where.</li>
+<li><b>Stock photos</b> of houses and smiling models that could belong to any company in any state.</li>
+</ul>
+<p>If your current site has several of these, it is probably working harder for your designer's portfolio than for your phone.</p>
+
+<h2 id="use">How should you use contractor website examples for your own site?</h2>
+<p>Looking at examples is useful only if you turn it into decisions. A simple way to do that:</p>
+<ol>
+<li><b>Pick two or three sites you like</b> and write down what you notice in the first five seconds on your phone.</li>
+<li><b>Name the main action you want.</b> For emergency trades it is usually a call. For bigger projects it is often a form or consultation request.</li>
+<li><b>List your proof.</b> Licenses, years in business, reviews, badges and the best photos from past jobs.</li>
+<li><b>List your services and towns.</b> These become your service sections and your service area text.</li>
+<li><b>Check your current site against the six habits</b> in the first section and mark each one yes or no.</li>
+</ol>
+<p>That short list is most of a website brief. If you want to know how many pages to plan for, see <a href="/blog/how-many-pages-contractor-website">how many pages a contractor website needs</a>, and you can see more of the sites above on <a href="/our-work">our work page</a>.</p>
+<p>If you would rather skip the design project, our <a href="/home-service-website-design">contractor website design</a> service builds these habits into every site, written for your trade and your towns. It is a done for you build: plans start at $349 setup and $99 a month with no contracts, and most sites are live 48 hours after the onboarding form. See what is included on our <a href="{PRICING}">pricing page</a> or <a href="{GET}">get started here</a>.</p>
+"""
+},
+{
  "slug":"best-roofing-website-designs","date":"2026-11-30",
  "tag":"Website tips",
  "read":6,
