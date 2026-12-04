@@ -1,5 +1,83 @@
 POSTS = [
 {
+ "slug":"construction-company-website-ideas","date":"2026-12-04",
+ "tag":"Website tips",
+ "read":6,
+ "title":"Construction Company Website Ideas That Win More Bids",
+ "h1":"<em>Construction company website ideas</em> that win more bids",
+ "desc":"Construction company website ideas that help general contractors win more bids: project pages, a clear process, a bid form and visible credentials.",
+ "answer":"The construction company website ideas that win the most bids are practical ones: project pages that show scope and results, a plain step by step process, credentials up front, and a bid request form that asks for the details you need to price a job. The goal is to look like the safe, organized choice before the owner ever calls.",
+ "toc":[("why","Why do construction company websites lose bids?"),("ideas","What construction company website ideas actually win more bids?"),("projects","How should a construction company show past projects?"),("form","What should a construction bid request form ask?"),("commercial","Should residential and commercial work have separate pages?"),("start","Which construction company website ideas should you do first?")],
+ "faqs":[("Do general contractors need a website if most work comes from referrals?","Yes, because referred clients still look you up before they call. A homeowner or developer who hears your name will search for it, and a clear site with real projects and credentials confirms the referral. A missing or outdated site can quietly send that lead to the next name on their list."),
+  ("How many project photos should a construction website have?","Quality matters more than count. A handful of well documented projects with before, during and after photos, the scope and the location will do more than a gallery of hundreds of unlabeled images. Start with your best five to ten jobs and add new ones as you finish them.")],
+ "body":"""
+<p>Most general contractors do not lose bids because of their price alone. They lose them because the owner, developer or homeowner felt more confident about someone else. Your website is often the first place that confidence is built or lost. The construction company website ideas below are not about flashy design. They are about showing that you are organized, qualified and easy to work with, so you get invited to bid and win more of the jobs you price.</p>
+
+<h2 id="why">Why do construction company websites lose bids?</h2>
+<p>When someone is choosing who to trust with a remodel, an addition or a commercial build out, they are trying to lower their risk. A website loses that person when it raises questions instead of answering them. Common reasons:</p>
+<ul>
+<li><b>No proof of real work.</b> A few stock photos of hard hats tell the visitor nothing about what you have built.</li>
+<li><b>Vague services.</b> "Residential and commercial construction" does not say whether you take on a kitchen remodel, a new custom home or a tenant improvement.</li>
+<li><b>Hidden credentials.</b> License numbers, insurance and bonding are buried or missing.</li>
+<li><b>No clear next step.</b> A generic contact form with no hint of what happens after someone submits it.</li>
+<li><b>An outdated look.</b> A site that has not changed in years makes people wonder whether the company is still active.</li>
+</ul>
+
+<h2 id="ideas">What construction company website ideas actually win more bids?</h2>
+<p>These ideas all point at the same goal: make the visitor feel you are the low risk choice.</p>
+<ol>
+<li><b>A headline that names your work and your area.</b> For example, "Custom homes, additions and remodels in the Boise area." Visitors should know in seconds if you fit their project.</li>
+<li><b>Credentials in the first screen.</b> State license, insured and bonded, years in business, and any association memberships you actually hold.</li>
+<li><b>Project pages, not just a gallery.</b> More on this below, because it is the single biggest upgrade most contractor sites can make.</li>
+<li><b>A simple "how we work" section.</b> Consultation, site visit, written estimate, schedule, build, walkthrough. Spelling out your process answers the "what happens next" worry.</li>
+<li><b>A bid or estimate request form built for construction.</b> It should collect project type, location, rough timeline and budget range, so you can qualify leads before driving out.</li>
+<li><b>Team and crew photos.</b> Owners want to see who will be on their property. Real faces beat logos.</li>
+<li><b>Reviews from real clients</b> placed near your project pages and forms, where people are deciding.</li>
+<li><b>A service area list in plain text,</b> naming the cities and counties you work in.</li>
+</ol>
+<p>None of these require a big budget. They require organizing what you already have so a stranger can see it quickly.</p>
+
+<h2 id="projects">How should a construction company show past projects?</h2>
+<p>A wall of unlabeled photos is better than nothing, but a short project page wins more bids. Each one should cover:</p>
+<ul>
+<li><b>Project type and location,</b> such as "Second story addition, Meridian, ID."</li>
+<li><b>The scope in a few sentences:</b> what the client needed and what you built.</li>
+<li><b>Before, during and after photos.</b> Progress shots show organized job sites and good work habits, which matter to anyone who will live or work next to the project.</li>
+<li><b>Any challenge you solved,</b> like a tight lot, an old foundation or a schedule built around an occupied building.</li>
+<li><b>A client quote,</b> only if the client actually gave you one and agreed to share it.</li>
+</ul>
+<p>Group projects by type, such as remodels, additions, new homes and commercial, so a visitor can jump straight to work like theirs. Project pages also give search engines more real, local content to understand what you do and where, which supports your <a href="/local-seo-for-contractors">local SEO for contractors</a> without any extra writing for its own sake.</p>
+
+<h2 id="form">What should a construction bid request form ask?</h2>
+<p>A good form balances two things: enough detail to qualify the job, and short enough that people finish it. A solid starting point:</p>
+<ol>
+<li>Name, phone and email</li>
+<li>Project address or city</li>
+<li>Project type (remodel, addition, new build, commercial, other)</li>
+<li>Rough timeline (as soon as possible, 1 to 3 months, later)</li>
+<li>Budget range, with an "unsure" option</li>
+<li>A short description, with an optional upload for plans or photos</li>
+</ol>
+<p>Below the button, say what happens next, such as "We call you within one business day to set up a site visit." That one line removes a lot of hesitation. Keep a click to call button next to the form for people who would rather talk.</p>
+
+<h2 id="commercial">Should residential and commercial work have separate pages?</h2>
+<p>If you do both, yes. A homeowner planning a kitchen and a property manager planning a tenant build out care about different things. Homeowners want to know about cleanliness, communication and living through the project. Commercial clients care more about schedules, safety practices, working around open businesses and your capacity to handle the size of the job.</p>
+<p>Give each audience its own page with its own projects, its own headline and its own call to action. It keeps each page focused, and it helps you rank for both kinds of searches instead of one muddy page trying to do everything.</p>
+
+<h2 id="start">Which construction company website ideas should you do first?</h2>
+<p>If you are improving an existing site, work in this order:</p>
+<ol>
+<li><b>Fix the first screen:</b> clear headline, service area, credentials, call button and form.</li>
+<li><b>Build three to five project pages</b> from your best recent jobs.</li>
+<li><b>Add a short "how we work" section</b> to the home page.</li>
+<li><b>Swap your contact form</b> for a construction style bid request form.</li>
+<li><b>Split residential and commercial</b> if you do both.</li>
+</ol>
+<p>For a full look at what a builder's site should include, see our page on <a href="/general-contractor-website-design">construction company website design</a> for general contractors. If you want to compare how other trades approach this, our <a href="/home-service-website-design">contractor website design</a> page covers the same habits across home service businesses.</p>
+<p>If you would rather not build it yourself, we do it for you. Plans start at $349 setup and $99 a month with no contracts, and most sites are live 48 hours after the onboarding form. You can see what is included on our <a href="{PRICING}">pricing page</a> or <a href="{GET}">get started here</a>.</p>
+"""
+},
+{
  "slug":"contractor-website-examples","date":"2026-12-02",
  "tag":"Website tips",
  "read":6,
