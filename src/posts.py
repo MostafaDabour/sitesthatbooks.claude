@@ -1,5 +1,93 @@
 POSTS = [
 {
+ "slug":"construction-seo-general-contractors","date":"2026-12-07",
+ "tag":"Local SEO",
+ "read":7,
+ "title":"Construction SEO: A Plain Guide for General Contractors",
+ "h1":"<em>Construction SEO</em>: a plain guide for general contractors",
+ "desc":"Construction SEO in plain English: how general contractors get found on Google for remodels, additions and new builds in the towns they work.",
+ "answer":"Construction SEO is the work of getting your general contracting company found on Google when owners search for the projects you build, in the places you build them. For most GCs it comes down to four things: a page for each type of project you want, real project pages tied to real towns, a complete Google Business Profile, and steady reviews and local mentions.",
+ "toc":[("what","What is construction SEO, in plain terms?"),("different","Why is construction SEO different from SEO for other trades?"),("searches","What do people search for when they need a general contractor?"),("pages","Which pages does a construction SEO plan need?"),("projects","How do project pages help construction SEO?"),("google","What should a general contractor fix on Google Business Profile?"),("time","How long does construction SEO take, and how do you track it?")],
+ "faqs":[("Should a general contractor do SEO or just run ads?","They do different jobs. Ads put you in front of searchers right away but stop the day you stop paying. SEO builds slowly but keeps bringing in searches without a cost per click. Many GCs use ads to fill gaps while their pages and profile build up, then lean on organic search once it starts producing steady leads."),
+  ("Can I do construction SEO myself?","Yes, much of it is organizing what you already have: writing clear service pages, documenting finished jobs, keeping your Google Business Profile current and asking happy clients for reviews. The hard part is consistency. Owners who stick with it for months usually see more from it than owners who make one big push and stop.")],
+ "body":"""
+<p>Construction SEO sounds technical, but the idea is simple. When a homeowner searches "home addition contractor" or a property manager searches "commercial remodel near me," you want your company to be one of the names they see. This guide explains construction SEO for general contractors in plain language: what Google is looking for, which pages matter, and what you can do this month without hiring an agency or learning a new vocabulary.</p>
+
+<h2 id="what">What is construction SEO, in plain terms?</h2>
+<p>SEO stands for search engine optimization. For a general contractor, it means making it easy for Google to understand three things about your business:</p>
+<ul>
+<li><b>What you build:</b> remodels, additions, custom homes, tenant improvements, or whatever your real mix of work is.</li>
+<li><b>Where you build it:</b> the cities and counties you actually take jobs in.</li>
+<li><b>Why you can be trusted:</b> licensing, finished projects, reviews and mentions from other local sources.</li>
+</ul>
+<p>When those three things are clear on your website and your Google Business Profile, Google has a reason to show you for the searches that turn into bids. When they are vague, Google shows someone else.</p>
+
+<h2 id="different">Why is construction SEO different from SEO for other trades?</h2>
+<p>A plumber or HVAC company is mostly chasing urgent searches. Someone has a leak or no heat, they search, and they call within minutes. General contracting works differently, and your SEO should reflect that:</p>
+<ul>
+<li><b>Longer decisions.</b> People planning an addition or a kitchen remodel research for weeks or months. They visit your site more than once, so depth matters more than a big call button alone.</li>
+<li><b>Higher stakes.</b> A large project is a big financial decision. Searchers look hard for proof: photos, scope, credentials and reviews.</li>
+<li><b>Many project types.</b> One GC might handle remodels, additions, new homes and light commercial. Each one is a different search, and one general "services" page cannot rank for all of them.</li>
+<li><b>Wider service areas.</b> GCs often drive farther for a big job than a service tech does for a repair, so you need to show Google every town you want work from, not just your home base.</li>
+</ul>
+
+<h2 id="searches">What do people search for when they need a general contractor?</h2>
+<p>Searches usually fall into a few groups. Thinking in these groups helps you decide which pages to build:</p>
+<ol>
+<li><b>Project searches:</b> "kitchen remodel contractor," "room addition builder," "basement finishing company."</li>
+<li><b>Project plus place:</b> "home addition contractor Plano TX," "custom home builder near me."</li>
+<li><b>Role searches:</b> "general contractor near me," "licensed general contractor [city]."</li>
+<li><b>Research searches:</b> "how long does a home addition take," "do I need a permit for a deck."</li>
+<li><b>Name searches:</b> people who heard about you from a neighbor or saw your truck sign and look you up.</li>
+</ol>
+<p>The first three groups bring the most bid requests. Research searches are useful too, but they work best as support for your main pages. Name searches are won by having a clear, current site at all, which is why even referral based GCs need one.</p>
+
+<h2 id="pages">Which pages does a construction SEO plan need?</h2>
+<p>You do not need hundreds of pages. You need the right ones, each focused on one thing:</p>
+<ul>
+<li><b>A home page</b> that states what you build and where in the first lines, with your license, insurance and a clear way to request a bid.</li>
+<li><b>One page per main project type</b> you want more of, such as remodels, additions, new construction and commercial. Each should explain the scope you handle, your process and show related projects.</li>
+<li><b>Service area pages</b> for the towns where you most want work, written with real local detail like neighborhoods you have built in and the kind of homes common there, not the same text with the city name swapped.</li>
+<li><b>Project pages</b> for finished jobs, covered in the next section.</li>
+<li><b>An about page</b> with your team, history and credentials, since trust is a big part of how people choose a builder.</li>
+</ul>
+<p>Keep the structure simple and link the pages to each other: project type pages should point to matching projects, and project pages should point back to the project type and the town. For a full list of what a builder's site should include, see our <a href="/general-contractor-website-design">general contractor website design</a> page.</p>
+
+<h2 id="projects">How do project pages help construction SEO?</h2>
+<p>Project pages are the most useful SEO tool a general contractor has, and most GCs skip them. A short page for each finished job does several things at once:</p>
+<ul>
+<li>It gives Google real, unique content tied to a project type and a town, like "Second story addition in Frisco."</li>
+<li>It shows searchers proof of the exact kind of work they are planning.</li>
+<li>It builds your coverage of towns naturally, without thin pages written only for search.</li>
+</ul>
+<p>Each project page should include the project type and city in the heading, a few sentences on what the client needed and what you built, before and after photos with plain descriptive file names and alt text, and a link to request a bid. Add a client quote only if the client actually gave you one and agreed to share it. If you publish one or two of these a month, your site grows steadily with exactly the content construction SEO rewards.</p>
+
+<h2 id="google">What should a general contractor fix on Google Business Profile?</h2>
+<p>Your Google Business Profile is what shows in the map results, and it works hand in hand with your website. For a GC, the common fixes are:</p>
+<ol>
+<li><b>Primary category.</b> Pick the one that best matches the work you most want, then add secondary categories for other work you really do.</li>
+<li><b>Services list.</b> Add each project type in plain words, matching the pages on your website.</li>
+<li><b>Service areas.</b> List the cities or counties you actually cover.</li>
+<li><b>Photos.</b> Upload finished project photos regularly, not just your logo.</li>
+<li><b>Consistent details.</b> Your business name, phone and address should match your website and any directories or association listings you are on.</li>
+<li><b>Reviews.</b> Ask every happy client, and reply to each review. Reviews that mention the project type and town are especially helpful.</li>
+</ol>
+<p>The map side of search has its own rules, which we cover in our guide to <a href="/local-seo-for-contractors">local SEO for contractors</a> and in <a href="/blog/rank-in-google-map-pack">how to rank in the Google map pack</a>.</p>
+
+<h2 id="time">How long does construction SEO take, and how do you track it?</h2>
+<p>SEO is slow by nature. Fixing your profile and the basics on your site can make a difference within weeks, but ranking for competitive project searches in a busy metro usually takes months of steady work. There is no honest way to promise a specific ranking by a specific date.</p>
+<p>Track a few simple things instead of chasing every number:</p>
+<ul>
+<li>Calls and bid requests from your website and Google profile each month.</li>
+<li>Which pages people land on, using free tools like Google Search Console.</li>
+<li>The searches you show up for, and whether the list grows to include more project types and towns.</li>
+<li>How many reviews you add each month.</li>
+</ul>
+<p>Ask every new lead how they found you. It is the simplest tracking there is, and it tells you whether your construction SEO is turning into real jobs.</p>
+<p>If you would rather have this handled, we build general contractor websites with project type pages, service areas and a bid request form, and our Get Found plan adds ongoing local SEO for $248 a month total. Sites start at $349 setup and $99 a month, with no contracts, and most go live 48 hours after the onboarding form. See the details on our <a href="{PRICING}">pricing page</a> or <a href="{GET}">get started here</a>.</p>
+"""
+},
+{
  "slug":"construction-company-website-ideas","date":"2026-12-04",
  "tag":"Website tips",
  "read":6,
