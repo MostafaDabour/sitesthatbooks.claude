@@ -1,5 +1,80 @@
 POSTS = [
 {
+ "slug":"hvac-website-examples","date":"2026-12-09",
+ "tag":"Website tips",
+ "read":7,
+ "title":"HVAC Website Examples: 8 Features the Best Ones Share",
+ "h1":"<em>HVAC website examples</em>: 8 features the best ones share",
+ "desc":"HVAC website examples worth learning from: 8 features the best heating and cooling sites share, from seasonal headlines to clear maintenance plans.",
+ "answer":"The best HVAC website examples are not the prettiest ones. They change their message with the season, help a worried homeowner match a symptom to a service, separate repair from replacement and residential from commercial, spell out what a maintenance plan includes, and make calling easy at any hour. You can check your own site against all eight features in about ten minutes.",
+ "toc":[("common","What do the best HVAC website examples have in common?"),("season","Feature 1: why do top HVAC sites change with the season?"),("symptoms","Feature 2: how do they turn symptoms into service calls?"),("replace","Feature 3: how do they handle repair versus replacement?"),("customers","Feature 4: why split residential and commercial customers?"),("plans","Feature 5: what does a strong maintenance plan section say?"),("brands","Feature 6: should an HVAC site list the brands it services?"),("people","Feature 7: how do they show the real techs and trucks?"),("hours","Feature 8: how do they explain after hours service?"),("use","How do you use these HVAC website examples on your own site?")],
+ "faqs":[("Where can I find good HVAC website examples to study?","Start with the HVAC companies that show up in the Google map results for your own town, since they are competing for the same customers you are. Open each site on your phone, try to find the phone number, the service area and the maintenance plan, and note which sites make that easy. Design galleries are fine for ideas, but local competitors show you what homeowners near you actually see."),
+  ("Do I need all eight features to get calls from my HVAC website?","No. A site with a clear first screen, a visible phone number and your service area written out can already bring in calls. The eight features are the habits that separate good HVAC sites from great ones. Add them one at a time, starting with whichever gap would cost you the most calls in your busy season.")],
+ "body":"""
+<p>If you are planning a new site or fixing an old one, looking at HVAC website examples is a smart place to start. The catch is that most example galleries judge sites by how they look. A heating and cooling website has a more practical job: turn a homeowner with a broken system, or a property manager with a failing rooftop unit, into a phone call. Below are eight features that show up again and again on the HVAC sites that do that job well, with a quick note on how to add each one to your own site.</p>
+
+<h2 id="common">What do the best HVAC website examples have in common?</h2>
+<p>The basics are the same as any trade: what you do and where in the first screen, a tap to call button, trust signals near the top and fast pages on a phone. We cover those in <a href="/blog/what-should-an-hvac-website-include">what an HVAC website should include</a>, so this guide skips ahead.</p>
+<p>What makes HVAC different is timing and money. Demand swings hard with the weather, many calls are urgent, and a single replacement can cost a homeowner more than anything else they buy for the house that year. The strongest HVAC website examples are built around those three facts. Each feature below comes back to one of them.</p>
+
+<h2 id="season">Feature 1: why do top HVAC sites change with the season?</h2>
+<p>A homeowner searching in January wants heat. A banner about AC tune ups tells them they might be in the wrong place. The best HVAC sites swap the main headline and button as the weather turns:</p>
+<ul>
+<li><b>Winter:</b> furnace and heat pump repair up front, with "No heat? Call now" as the main action.</li>
+<li><b>Summer:</b> AC repair and replacement up front.</li>
+<li><b>Spring and fall:</b> tune ups and maintenance plans, when your schedule has room.</li>
+</ul>
+<p>This only works if changing the site is quick. If an update takes a week and a support ticket, the season is half over before the new message goes live. For more on the quiet months, see our <a href="/blog/hvac-slow-season-marketing">HVAC slow season marketing ideas</a>.</p>
+
+<h2 id="symptoms">Feature 2: how do they turn symptoms into service calls?</h2>
+<p>Homeowners rarely know what part failed. They know what they notice: the AC is blowing warm air, the furnace keeps turning on and off, there is a burning smell, the water heater closet is wet. Good HVAC sites include a short "common problems" section written in those words.</p>
+<p>Each problem gets two or three plain sentences: what it might mean, whether it is safe to wait, and a button to book a visit. Keep it short and do not turn it into a repair guide. The goal is to show the homeowner you understand their problem, then make calling the easy next step. These phrases also match how people search, which helps the right pages show up.</p>
+
+<h2 id="replace">Feature 3: how do they handle repair versus replacement?</h2>
+<p>Someone whose 15 year old system just broke again is asking one question: fix it or replace it? Weaker sites ignore that question. Stronger ones give replacement its own page that explains, in general terms, what goes into the decision, such as the age of the equipment, how often it has needed repairs and whether parts are still easy to get.</p>
+<p>That page should also explain what a replacement estimate visit looks like, what options you usually offer and whether financing is available. It should never pressure. A homeowner who feels informed is far more likely to ask you for the quote than one who feels pushed.</p>
+
+<h2 id="customers">Feature 4: why split residential and commercial customers?</h2>
+<p>If you serve both, they need different paths. A homeowner wants comfort, a fair price and a clean tech. A restaurant owner or property manager wants response times, rooftop and refrigeration experience and someone who can work around business hours.</p>
+<p><a href="https://www.gnrpdx.com/" rel="noopener" target="_blank">Great Northern Refrigeration</a>, a Portland area company we built a site for, is a good example. Their services are split by customer type, with commercial, supermarket, residential and industrial work each getting their own path, and a 24/7 emergency message near the top. We walk through that site and two others in our <a href="/blog/contractor-website-examples">contractor website examples</a> guide.</p>
+
+<h2 id="plans">Feature 5: what does a strong maintenance plan section say?</h2>
+<p>Almost every HVAC site mentions a maintenance plan. The best ones say exactly what a member gets, so nobody has to call to find out. A clear plan section lists:</p>
+<ul>
+<li>How many visits per year, and which systems are covered</li>
+<li>What happens at each visit, in plain words</li>
+<li>Member perks you really offer, such as priority scheduling or a repair discount</li>
+<li>The price or how pricing works, if you are comfortable sharing it</li>
+<li>A sign up button or short form, not just "call for details"</li>
+</ul>
+<p>Plans smooth out the slow months, so this section deserves the same care as your repair pages.</p>
+
+<h2 id="brands">Feature 6: should an HVAC site list the brands it services?</h2>
+<p>Yes, if it is true. Many homeowners know the brand name on the unit outside long before they know the model or the problem, and some search for that brand plus "repair." A simple line or short section listing the brands you install and service answers a common question before the call. If you hold manufacturer certifications or dealer status, show them, but only the ones you actually have.</p>
+
+<h2 id="people">Feature 7: how do they show the real techs and trucks?</h2>
+<p>Letting a stranger into your home is a real decision. The HVAC sites that earn trust fastest show the people who will show up: photos of your techs in uniform, your branded vans, and short notes on experience or training. Pair that with recent Google reviews that mention the job and the town. Stock photos of smiling models in clean uniforms do the opposite, because homeowners can tell.</p>
+
+<h2 id="hours">Feature 8: how do they explain after hours service?</h2>
+<p>"24/7 service" on a banner is a start. The best sites answer the next questions too: who picks up at night, whether after hours visits cost more, and roughly how soon someone can come out. Clear answers keep people from calling three companies to compare. If you do not offer after hours service, say so and say when you open. Being honest here avoids an angry call later.</p>
+
+<h2 id="use">How do you use these HVAC website examples on your own site?</h2>
+<p>Open your site on your phone and check each feature with a yes or no:</p>
+<ol>
+<li>Does the first screen match the current season?</li>
+<li>Is there a common problems section in homeowner language?</li>
+<li>Does replacement have its own page with a clear estimate path?</li>
+<li>Are residential and commercial customers sent down separate paths, if you serve both?</li>
+<li>Does your maintenance plan section say exactly what is included?</li>
+<li>Are the brands you service listed?</li>
+<li>Are your real techs and trucks shown?</li>
+<li>Are your hours and after hours policy explained?</li>
+</ol>
+<p>Fix the "no" answers before your next busy season. These habits also support your <a href="/local-seo-for-contractors">local SEO for contractors</a>, since pages that answer real questions tend to hold up better in search.</p>
+<p>If you would rather have it done for you, our <a href="/hvac-websites">HVAC website design</a> service builds all eight features in from day one, written for your company and your area. Plans start at $349 setup and $99 a month with no contracts, and most sites are live 48 hours after the onboarding form. See the details on our <a href="{PRICING}">pricing page</a> or <a href="{GET}">get started here</a>.</p>
+"""},
+
+{
  "slug":"construction-seo-general-contractors","date":"2026-12-07",
  "tag":"Local SEO",
  "read":7,

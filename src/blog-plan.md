@@ -52,10 +52,10 @@ When fewer than 5 unchecked topics remain, the agent adds 10 new ones at the bot
 - [x] Contractor Website Examples: What the Best Have in Common (contractor-website-examples) 2026-12-02
 - [x] Construction Company Website Ideas That Win More Bids (construction-company-website-ideas) 2026-12-04
 - [x] Construction SEO: A Plain Guide for General Contractors (construction-seo-general-contractors) 2026-12-07
+- [x] HVAC Website Examples: 8 Features the Best Ones Share (hvac-website-examples) 2026-12-09
 
 ## Up next
 <!-- Topics below the line were picked from OpenSEO keyword research (US, 2026-11-28): low difficulty (KD 0 to 3) with real search volume, plus Search Console queries already showing impressions. Write these first, in order. -->
-- [ ] HVAC Website Examples: 8 Features the Best Ones Share | K2 | target: hvac website examples | link: /hvac-websites
 - [ ] Plumbing Website Templates vs a Done for You Site | K1 | target: plumbing website template | link: /plumber-websites
 - [ ] What Does a Website Cost for a New Contractor Business? | K9 | target: contractor website cost | link: /pricing
 - [ ] HVAC Website Design That Sells Maintenance Plans | K2 | target: hvac website design | link: /hvac-websites
