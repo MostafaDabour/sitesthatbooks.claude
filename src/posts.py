@@ -1,5 +1,85 @@
 POSTS = [
 {
+ "slug":"plumbing-website-template-vs-done-for-you","date":"2026-12-11",
+ "tag":"Website tips",
+ "read":7,
+ "title":"Plumbing Website Template vs a Done for You Site",
+ "h1":"<em>Plumbing website template</em> or a done for you site: which fits your shop?",
+ "desc":"A plumbing website template is cheap to start but leaves the writing, local pages and upkeep to you. Here is how it compares to a done for you site.",
+ "answer":"A plumbing website template gives you a ready made layout, but you still write every page, set up the local SEO, connect your forms and keep it updated. A done for you site hands all of that to a team for a setup fee and a monthly plan. Pick a template if you have the time and like doing it yourself; pick done for you if your hours are worth more on jobs.",
+ "toc":[("what","What do you actually get with a plumbing website template?"),("missing","What does a plumbing website template leave out?"),("good","How do you spot a good plumbing website template?"),("time","How much time does a template site really take?"),("dfy","What changes with a done for you plumbing site?"),("choose","Which one should your plumbing business choose?")],
+ "faqs":[("Can a plumbing website template rank on Google?","Yes, a template can rank if the pages on it are written well. Google looks at what the page says, how fast it loads and whether it matches what people search for, not where the layout came from. The catch is that the template only supplies the layout. The service pages, town names, titles and Google Business Profile link are still up to you, and that work is what decides whether the site shows up."),
+  ("Can I switch from a template site to a done for you site later?","Yes. Most owners who switch keep their domain name and point it to the new site, so customers and Google find you at the same address. Before you switch, make sure the domain is registered in your name and that you can save your photos and any page text you want to keep. A good provider will also set up redirects so old page links still work.")],
+ "body":"""
+<p>If you are shopping for a new site, you have probably seen a plumbing website template that looks great in the preview: a big photo of a van, a bold phone number, a few service boxes. It is tempting to buy one and fill it in over a weekend. Sometimes that works out fine. Often the weekend turns into a month, and the finished site still does not bring in calls. This guide compares a plumbing website template with a done for you site, so you can choose based on what each one really involves for a working plumber.</p>
+
+<h2 id="what">What do you actually get with a plumbing website template?</h2>
+<p>A template is a pre built design. You usually get it with a website builder or buy it as a theme for a platform you host yourself. It typically includes:</p>
+<ul>
+<li>A home page layout with a header, a hero section and spots for services</li>
+<li>Blank or sample pages for about, services and contact</li>
+<li>Placeholder text and stock photos</li>
+<li>Basic styling you can change, such as colors and fonts</li>
+</ul>
+<p>That is a real head start on looks. What you are buying is the shell. Everything that makes a homeowner with a leaking water heater pick up the phone still has to go inside it, and that part is on you.</p>
+
+<h2 id="missing">What does a plumbing website template leave out?</h2>
+<p>Most templates are built to look good in a demo, not to win emergency calls in your town. Here is what you will usually have to add yourself:</p>
+<ul>
+<li><b>Your words.</b> Placeholder text like "We provide quality plumbing solutions" says nothing. You need copy that names your services, your towns and your hours.</li>
+<li><b>One page per service.</b> Drain cleaning, water heaters, sewer lines and leak repair each deserve their own page. Templates usually ship with one generic services page. Our guide to <a href="/blog/plumbing-service-pages-that-rank">plumbing service pages that rank</a> covers what goes on each one.</li>
+<li><b>Local SEO setup.</b> Page titles with your city, a service area section, your business name, address and phone written the same way as on your Google Business Profile, and a sitemap submitted to Google.</li>
+<li><b>Emergency details.</b> Whether you answer after hours, how fast you can usually get there and a tap to call button that stays visible on a phone.</li>
+<li><b>Real proof.</b> Your license number, your reviews, photos of your own crew and trucks. Stock photos of models in clean overalls do not build trust.</li>
+<li><b>Working forms.</b> Someone has to connect the contact form so leads land in your inbox or phone, and test that it really sends.</li>
+</ul>
+<p>If you skip these, you get a nice looking site that makes the mistakes we list in <a href="/blog/plumbing-website-design-mistakes">plumbing website design mistakes that cost emergency calls</a>.</p>
+
+<h2 id="good">How do you spot a good plumbing website template?</h2>
+<p>If you decide to go the template route, choose carefully. Open the demo on your phone, not your computer, and check:</p>
+<ol>
+<li><b>Is the phone number big and tappable at the top?</b> If it is hidden in a menu, move on.</li>
+<li><b>Does it load fast on mobile data?</b> Heavy sliders and video backgrounds look slick and slow everything down.</li>
+<li><b>Can you add many service pages easily?</b> You want a simple way to copy a service layout, not one fixed services page.</li>
+<li><b>Can you edit page titles and descriptions?</b> Without this, you cannot set up basic SEO.</li>
+<li><b>Is there a sticky call button on mobile?</b> Plumbing customers are often standing in water. One tap matters.</li>
+<li><b>Does it look like your shop after you swap the photos?</b> Some templates only look good with their own stock images.</li>
+</ol>
+<p>A template that passes all six is a reasonable foundation. Then the real work begins: writing and setting up the pages listed above.</p>
+
+<h2 id="time">How much time does a template site really take?</h2>
+<p>The purchase is fast. The build is not. A plumber setting up a template site usually needs to:</p>
+<ul>
+<li>Write a home page, an about page and a separate page for each main service</li>
+<li>Gather and edit photos of the crew, trucks and finished work</li>
+<li>Set up page titles, the service area and the Google Business Profile link</li>
+<li>Connect the domain, the contact form and any call tracking</li>
+<li>Test everything on a phone and fix what breaks</li>
+</ul>
+<p>How long that takes depends on how comfortable you are with computers and writing, but it is rarely one weekend. Then there is upkeep: platform updates, a broken form nobody noticed, a new service you forgot to add, a seasonal message that never went up. Every hour you spend on it is an hour you are not on a job or with your family. We go deeper on this tradeoff in our <a href="/done-for-you-vs-website-builder">done for you vs website builder</a> comparison.</p>
+
+<h2 id="dfy">What changes with a done for you plumbing site?</h2>
+<p>With a done for you site, a team does the writing, design, setup and updates for you. Your part is answering questions about your business, sending a few photos and approving the result. For plumbers, that means the site is built around how plumbing customers search and call, not around a generic layout.</p>
+<p>Here is how our version works. You fill out an onboarding form and your site goes live 48 hours later. The <a href="/pricing">launch plan</a> is $349 setup plus $99 a month, and it covers hosting and updates. If you want ongoing local SEO, Get Found adds $149 a month ($248 a month total). Get Booked adds $499 a month on top of Get Found, for $747 a month total. There are no contracts. If you do not love the site on the launch call and we cannot fix it on that call, you get the setup fee back.</p>
+<p>You can see what goes into our <a href="/plumber-websites">plumbing website design</a>, including emergency call layouts and service pages, before you decide.</p>
+
+<h2 id="choose">Which one should your plumbing business choose?</h2>
+<p>A plumbing website template makes sense if:</p>
+<ul>
+<li>You enjoy writing and tinkering with tech, and you have spare evenings</li>
+<li>You are just starting out and want to control every detail yourself</li>
+<li>You already know the basics of local SEO and how to set them up</li>
+</ul>
+<p>A done for you site makes more sense if:</p>
+<ul>
+<li>Your time is booked with jobs, estimates and running the crew</li>
+<li>You tried a template before and it never got finished or never brought calls</li>
+<li>You want someone to make changes when you add a service or a town</li>
+</ul>
+<p>Either way, the test is the same: open the finished site on your phone and ask whether a stressed homeowner could tell in five seconds what you fix, where you work and how to call you. If you want to know which pages to build first, see <a href="/blog/what-pages-should-a-plumbing-website-have">what pages a plumbing website should have</a>. If you would rather skip the template and have it handled, <a href="/get-started">get started here</a> and your site can be live in 48 hours.</p>
+"""
+},
+{
  "slug":"hvac-website-examples","date":"2026-12-09",
  "tag":"Website tips",
  "read":7,
