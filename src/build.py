@@ -31,6 +31,13 @@ GHL_WEBHOOK = "https://services.leadconnectorhq.com/hooks/20s74Ma9bI9VvC7iqVW3/w
 CLOUDINARY_CLOUD = "lfktoefi"
 CLOUDINARY_PRESET = "fekgn3gt"
 
+# Founding offer landing pages (/offer, /offer/garage-door). Ad traffic only, noindex.
+OFFER_PRICE = "$97"
+OFFER_SPOTS = 20
+# Paste the GHL order form / checkout link here. While empty, the page shows a short claim form instead.
+CHECKOUT_URL = ""
+CALL_URL = "https://book.sitesthatbook.com/widget/bookings/website-strategy-explore"
+
 PAGES = []  # (path, priority) for sitemap
 
 def L(path):
@@ -182,7 +189,24 @@ def form_script(body):
     js = open("forms.js").read().replace("__HOOK__", GHL_WEBHOOK).replace("__CLOUD__", CLOUDINARY_CLOUD).replace("__PRESET__", CLOUDINARY_PRESET)
     return SCRIPT % "" + "\n<script>" + js + "</script>"
 
-def page(path, title, desc, body, active="", schema=None, og_type="website", priority="0.7", noindex=False):
+def lp_header():
+    start = CHECKOUT_URL or "#start"
+    return f'''<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap nav">
+{brand()}
+<div class="nav-cta"><a class="nav-phone" href="tel:{TEL}">{PHONE}</a><a class="btn btn-primary btn-sm" href="{start}" data-checkout>Start for {OFFER_PRICE}</a></div>
+</div></header>'''
+
+def lp_footer():
+    start = CHECKOUT_URL or "#start"
+    return f'''<footer class="site-footer"><div class="wrap">
+<div class="foot-base" style="border-top:0;padding-top:0"><span>{brand(light=True)}</span>
+<span><a href="{FB}" rel="noopener">Facebook</a> &nbsp;.&nbsp; <a href="{IG}" rel="noopener">Instagram</a> &nbsp;.&nbsp; <a href="tel:{TEL}">{PHONE}</a> &nbsp;.&nbsp; <a href="mailto:{EMAIL}">{EMAIL}</a></span></div>
+<div class="foot-base"><span>&copy; {date.today().year} SitesThatBook. 30 N Gould St, Sheridan, WY 82801.</span><span><a href="{L("privacy")}">Privacy Policy</a> &nbsp;.&nbsp; <a href="{L("terms")}">Terms of Service</a></span></div>
+</div></footer>
+<div class="callbar"><a class="btn btn-ghost" href="tel:{TEL}">Call us</a><a class="btn btn-primary" href="{start}" data-checkout>Start for {OFFER_PRICE}</a></div>'''
+
+def page(path, title, desc, body, active="", schema=None, og_type="website", priority="0.7", noindex=False, lp=False):
     canonical = SITE + ("/" + path if path else "/")
     graph = [ORG, WEBSITE] + (schema or [])
     ld = json.dumps({"@context":"https://schema.org","@graph":graph}, ensure_ascii=False)
@@ -213,12 +237,12 @@ def page(path, title, desc, body, active="", schema=None, og_type="website", pri
 {css_tag()}
 <script type="application/ld+json">{ld}</script>
 </head>
-<body>
-{header(active)}
+<body{' class="lp"' if lp else ''}>
+{lp_header() if lp else header(active)}
 <main id="main">
 {body}
 </main>
-{footer()}
+{lp_footer() if lp else footer()}
 {form_script(body)}
 </body>
 </html>'''
@@ -696,7 +720,7 @@ def faq_page():
          body, active="", priority="0.7", schema=[faq_schema(allf), crumbs_schema([("Home",""),("FAQ","faq")])])
 
 def trade_options(selected=""):
-    return "".join(f'<option value="{t["name"]}">{t["name"]}</option>' for t in TRADES) + '<option value="Other">Other home service</option>'
+    return "".join(f'<option value="{t["name"]}"{" selected" if selected and t["name"].lower()==selected.lower() else ""}>{t["name"]}</option>' for t in TRADES) + '<option value="Other">Other home service</option>'
 
 def form_html(name, fields_html, button, ok):
     return f'''<form class="form" name="{name}" method="POST" data-stb="1" data-netlify="true">
@@ -1195,6 +1219,120 @@ def legal():
     page("terms","Terms of Service | SitesThatBook","Terms for SitesThatBook website plans: setup and monthly fees, the 48 hour launch timeline, our setup fee guarantee, cancellation and ownership.",
          hero("Legal","Terms of Service","",crumbs=[("Home",""),("Terms of Service","")],ctas=False)+terms, priority="0.2")
 
+# ---------------------------------------------------------------- founding offer landing pages
+OFFER_TRADES = {
+ "": {"who":"home service businesses","label":"Home service","mock":("Plumbing","Same day plumbing you can count on"),
+      "t1":("AI answered","Water heater leaking, booked","9:15 PM . Tonight"),"t2":("Missed call","Texted back automatically","2 sec ago"),
+      "pain":"You are on a roof, under a sink or behind the wheel. The phone rings, you can't pick up, and the homeowner calls the next company on Google."},
+ "garage-door": {"who":"garage door companies","label":"Garage door","mock":("Garage Door","Broken spring? Same day repair"),
+      "t1":("AI answered","Broken spring, car stuck inside","7:12 AM . Booked 9 AM"),"t2":("Missed call","Texted back automatically","2 sec ago"),
+      "pain":"A broken spring traps a car at 7 AM. That homeowner calls three garage door companies and books the first one that picks up. If you are on a job, that is not you."},
+}
+
+def offer_page(key=""):
+    o = OFFER_TRADES[key]
+    path = "offer" + ("/" + key if key else "")
+    start = CHECKOUT_URL or "#start"
+    who = o["who"]
+    included = ["A 5-page website written for your trade and service area","AI receptionist that answers calls 24/7, qualifies the job and books it",
+                "Missed call text back within seconds","AI replies to website chat and text messages","Online booking with confirmations and reminders",
+                "Automatic Google review requests after every job","Hosting, SSL and your domain connected","Monthly report: calls answered, jobs booked, reviews earned"]
+    rows = [("What you get","Website plus AI receptionist, texting, booking and reviews","Website only. AI and texting are add-ons","Answers calls in office hours only"),
+            ("Setup fee","None","Varies","Hiring and training time"),
+            ("Monthly cost",f"{OFFER_PRICE} founding price","Often $150 to $200 for the site alone","Often $2,000+ for a part time hire"),
+            ("Answers at 10 PM and weekends","Yes","No","No"),
+            ("Ready","Website in 2 days","Often weeks","Weeks to hire")]
+    table = '<div class="table-wrap"><table><thead><tr><th scope="col"></th><th scope="col">SitesThatBook founding offer</th><th scope="col">Typical website service</th><th scope="col">Hiring a receptionist</th></tr></thead><tbody>' + "".join(f'<tr><th scope="row">{a}</th><td class="yes">{b}</td><td>{c}</td><td>{d}</td></tr>' for a,b,c,d in rows) + '</tbody></table></div><p class="form-note" style="margin-top:10px">Other columns show common market ranges, not quotes from any specific company.</p>'
+    faqs = [
+     ("Why only $97 a month?",f"It is a founding price for our first {OFFER_SPOTS} {who}. We want real results and real reviews from businesses like yours, so we keep the price low for the people who start first. Your price stays at {OFFER_PRICE} for as long as you stay with us."),
+     ("Is there a contract?","There is a 3 month minimum, then it is month to month and you can cancel anytime. The minimum gives the AI receptionist and your new site enough time to show what they can do."),
+     ("Is there a setup fee?",f"No. You pay {OFFER_PRICE} for your first month at checkout and we start building. That is it."),
+     ("What are usage costs?","Calls, text messages and AI minutes are billed at cost from a small prepaid balance in your account. We do not mark them up. You see the rates before anything is switched on, and a slow week costs less."),
+     ("Do I keep my phone number?","Yes. We set up call forwarding so missed or after hours calls go to your AI receptionist. Your customers keep calling the number they already know."),
+     ("When does texting start?","Your website is ready in 2 days. Business texting needs a one time carrier registration. We handle the paperwork for you and switch texting on as soon as it is approved."),
+     ("What if I cancel?","Your site and AI receptionist switch off at the end of your paid month. Your domain is always yours, and we send you a copy of your content if you ask."),
+     ("Can I talk to someone first?",f"Of course. Book a 10 minute call or call {PHONE}."),
+    ]
+    if CHECKOUT_URL:
+        action = f'<a class="btn btn-primary" href="{CHECKOUT_URL}" data-checkout style="width:100%">Start for {OFFER_PRICE}</a><p class="form-note">Secure checkout. You fill the 10 minute onboarding form right after.</p>'
+        claim = ""
+    else:
+        action = '<a class="btn btn-primary" href="#claim" style="width:100%">Claim my founding spot</a><p class="form-note">Takes 30 seconds. We text you the secure checkout link.</p>'
+        fields = (field("name","Your name",ph="Mike Johnson") + field("business","Business name",ph="Johnson Garage Doors LLC") +
+                  f'<div class="field"><label for="trade">Your trade</label><select id="trade" name="trade" required><option value="">Choose your trade</option>{trade_options(o["label"])}</select></div>' +
+                  phone_field("Mobile phone") + field("email","Email","email",full=True,ph="you@yourcompany.com") +
+                  f'<input type="hidden" name="plan" value="founding-{OFFER_PRICE[1:]}-month">')
+        claim = f'<div class="lp-anchor" id="claim" style="margin-top:28px">{form_html("founding_offer", fields, "Claim my founding spot", "Got it. We will text you your secure checkout link shortly.")}</div>'
+    offer_card = f'''<div class="plan featured lp-offer"><span class="badge">Founding offer . {OFFER_SPOTS} spots</span><h3>Website + AI Receptionist</h3>
+ <div class="price">{OFFER_PRICE} <small>/month</small></div><div class="sub"><b>No setup fee.</b> Price locked for as long as you stay.</div>
+ {checks(included)}
+ {action}
+ <p class="form-note">3 month minimum, then month to month. Calls, texts and AI minutes billed at cost. The price goes up after the first {OFFER_SPOTS} businesses.</p></div>'''
+    body = f'''<section class="hero"><div class="wrap hero-grid">
+ <div class="hero-copy"><span class="eyebrow">Founding offer for {who}</span>
+  <h1>Your website and a 24/7 AI receptionist. <em>{OFFER_PRICE} a month.</em></h1>
+  <p class="lede">We build your website, answer your calls with AI, text back every missed call and ask happy customers for Google reviews. Website ready in 2 days. No setup fee.</p>
+  <div class="btn-row"><a class="btn btn-primary" href="{start}" data-checkout>Start for {OFFER_PRICE}</a><a class="btn btn-outline-light" href="{CALL_URL}" rel="noopener" target="_blank">Questions? Book a 10 min call</a></div>
+  <ul class="proof-row">{"".join(f"<li>{TICK}{i}</li>" for i in ["Website ready in 2 days","No setup fee","AI receptionist included","Price locked for life"])}</ul>
+ </div>
+ {phone_mock(o["mock"][0], o["mock"][1], o["t1"], o["t2"])}
+</div></section>
+
+<section class="section"><div class="wrap split">
+ <div class="stack"><span class="eyebrow">The problem</span><h2>Every missed call is a job for the next company on Google</h2>
+  <p class="lede">{o["pain"]}</p>
+  <p class="muted">Most homeowners do not leave a voicemail. They just call someone else. A nicer website alone does not fix that. Answering every call does.</p></div>
+ <div class="grid g2">
+  <div class="card"><h3>On a job</h3><p>The AI picks up, finds out what they need and books it into your calendar.</p></div>
+  <div class="card"><h3>After hours</h3><p>Calls at 10 PM and on Sundays get answered, not sent to voicemail.</p></div>
+  <div class="card"><h3>Missed call</h3><p>They get a text back in seconds, before they dial your competitor.</p></div>
+  <div class="card"><h3>Job done</h3><p>The customer gets a Google review request automatically.</p></div>
+ </div>
+</div></section>
+
+<section class="section mist"><div class="wrap">
+ <div class="section-head"><span class="eyebrow">How it works</span><h2>Pay once, fill one form, we do the rest</h2><p class="lede">Your part takes about 10 minutes.</p></div>
+ <div class="steps">
+  <div class="step"><span class="when">Today</span><h3>Start for {OFFER_PRICE}</h3><p>Check out, then fill the 10 minute onboarding form: your services, service area, logo and job photos.</p></div>
+  <div class="step"><span class="when">Day 2</span><h3>Your website is ready</h3><p>We write, design and set up your site, then walk you through it on a short call and connect your domain.</p></div>
+  <div class="step"><span class="when">Next</span><h3>The AI goes to work</h3><p>We forward your calls to your AI receptionist and switch on texting as soon as your carrier registration is approved.</p></div>
+ </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+ <div class="section-head"><span class="eyebrow">Compare</span><h2>Same price as a website. The AI receptionist is included.</h2></div>
+ {table}
+</div></section>
+
+<section class="section mist"><div class="wrap">
+ <div class="section-head"><span class="eyebrow">Our work</span><h2>Live sites we have built for home service pros</h2><p class="lede">Real businesses, real sites. Tap any one to open it.</p></div>
+ {work_cards()}
+</div></section>
+
+<section class="section"><div class="wrap grid g2">
+ <div class="guarantee">{SHIELD}<div class="stack"><h2>Ready in 2 Days Promise</h2><p>If your website is not ready 2 days after we get your completed onboarding form, your first month is free.</p></div></div>
+ <div class="guarantee">{SHIELD}<div class="stack"><h2>First Booked Job Promise</h2><p>If your AI receptionist does not book at least one job or estimate in your first 30 days with calls forwarded, your second month is free.</p></div></div>
+</div></section>
+
+<section class="section mist lp-anchor" id="start"><div class="wrap split" style="align-items:start">
+ <div class="stack"><span class="eyebrow">Founding offer</span><h2>{OFFER_SPOTS} spots at {OFFER_PRICE} a month. Then the price goes up.</h2>
+  <p class="lede">We only set up a few businesses each week so every site and AI receptionist gets done right. Founding clients keep {OFFER_PRICE} for as long as they stay.</p>
+  <p class="muted">Rather talk first? <a href="{CALL_URL}" rel="noopener" target="_blank">Book a 10 minute call</a> or call <a href="tel:{TEL}">{PHONE}</a>.</p>{claim}</div>
+ <div>{offer_card}</div>
+</div></section>
+
+<section class="section"><div class="wrap">
+ <div class="section-head"><span class="eyebrow">FAQ</span><h2>Questions {who} ask us</h2></div>
+ {faq_block(faqs)}
+</div></section>
+
+<section class="section tight"><div class="wrap"><div class="cta-band"><div><h2>Stop losing jobs to voicemail</h2><p>Website ready in 2 days. AI receptionist included. {OFFER_PRICE} a month.</p></div><div class="btn-row"><a class="btn btn-light" href="{start}" data-checkout>Start for {OFFER_PRICE}</a><a class="btn btn-outline-light" href="tel:{TEL}">{PHONE}</a></div></div></div></section>
+<script>document.addEventListener("click",function(e){{var a=e.target.closest&&e.target.closest("[data-checkout]");if(a&&a.getAttribute("href").indexOf("#")!==0&&window.fbq){{fbq("track","InitiateCheckout",{{value:{OFFER_PRICE[1:]},currency:"USD"}});}}}});</script>'''
+    title_who = "Garage Door Companies" if key == "garage-door" else "Home Service Businesses"
+    page(path, f"Website + AI Receptionist for {title_who}, {OFFER_PRICE}/mo | SitesThatBook",
+         f"Founding offer for {who}: a done-for-you website plus a 24/7 AI receptionist, missed call text back and Google review requests. {OFFER_PRICE} a month, no setup fee, website ready in 2 days.",
+         body, schema=[faq_schema(faqs)], noindex=True, lp=True)
+
 def not_found():
     body = hero("404","This page <em>moved</em>","The page you are looking for does not exist. Try one of these instead.",ctas=False) + f'''
 <section class="section"><div class="wrap"><div class="section-head"><h2>Popular pages</h2></div>{trades_grid()}</div></section>'''
@@ -1275,5 +1413,7 @@ if __name__ == "__main__":
     shutil.copy("assets/favicon.ico", os.path.join(OUT,"favicon.ico"))
     home(); industries(); pricing(); how_it_works(); our_work(); about(); faq_page(); get_started(); contact(); thanks()
     for t in TRADES: trade_page(t)
-    services(); cost_calculator(); services_compared(); compare_page(); comparison_pages(); blog(); legal(); not_found(); extras()
+    services(); cost_calculator(); services_compared(); compare_page(); comparison_pages(); blog(); legal(); not_found()
+    for k in OFFER_TRADES: offer_page(k)
+    extras()
     print(f"{MODE}: {len(PAGES)} indexable pages -> {OUT}/")

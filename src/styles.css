@@ -465,3 +465,12 @@ table.vs th[scope=col]:last-child{color:var(--blue-ink)}
 .qlist{display:flex;flex-direction:column;gap:10px;padding-left:22px}
 tr.best{background:var(--sky)}
 @media (max-width:640px){.glance{padding:18px}.glance dl>div{grid-template-columns:1fr;gap:4px}}
+
+/* Founding offer landing pages */
+.lp-anchor{scroll-margin-top:96px}
+.lp .guarantee{padding:26px;gap:20px;align-items:start}
+.lp .guarantee h2{font-size:1.35rem}
+.lp .guarantee .shield{width:54px;height:62px}
+.lp-offer{box-shadow:0 24px 50px rgba(10,31,68,.14)}
+.lp-offer .price{font-size:3rem}
+@media (max-width:640px){.lp .nav-phone{display:none}}
