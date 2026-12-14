@@ -54,10 +54,10 @@ When fewer than 5 unchecked topics remain, the agent adds 10 new ones at the bot
 - [x] Construction SEO: A Plain Guide for General Contractors (construction-seo-general-contractors) 2026-12-07
 - [x] HVAC Website Examples: 8 Features the Best Ones Share (hvac-website-examples) 2026-12-09
 - [x] Plumbing Website Template vs a Done for You Site (plumbing-website-template-vs-done-for-you) 2026-12-11
+- [x] What Does a Website Cost for a New Contractor Business? (new-contractor-business-website-cost) 2026-12-14
 
 ## Up next
 <!-- Topics below the line were picked from OpenSEO keyword research (US, 2026-11-28): low difficulty (KD 0 to 3) with real search volume, plus Search Console queries already showing impressions. Write these first, in order. -->
-- [ ] What Does a Website Cost for a New Contractor Business? | K9 | target: contractor website cost | link: /pricing
 - [ ] HVAC Website Design That Sells Maintenance Plans | K2 | target: hvac website design | link: /hvac-websites
 - [ ] Local SEO for Contractors Who Serve Several Towns | K10 | target: local seo for contractors | link: /local-seo-for-contractors
 - [ ] Online Booking for Contractors: How It Fits With Your Jobber Website | K8 | target: jobber website | link: /compare/sitesthatbook-vs-jobber-website

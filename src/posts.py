@@ -1,5 +1,82 @@
 POSTS = [
 {
+ "slug":"new-contractor-business-website-cost","date":"2026-12-14",
+ "tag":"Pricing",
+ "read":7,
+ "title":"What Does a Website Cost for a New Contractor Business?",
+ "h1":"<em>Contractor website cost</em> for a new business: what to spend in year one",
+ "desc":"Contractor website cost for a brand new business: what to buy in year one, what to skip, and how to launch a site that gets calls without draining cash.",
+ "answer":"For a new contractor business, a sensible first year contractor website cost is a few hundred dollars to start plus a modest monthly amount, not thousands upfront. Spend first on a fast 5 page site, your own domain and a Google Business Profile. Save the bigger marketing spend for after the phone starts ringing.",
+ "toc":[("why-different","Why is contractor website cost different for a new business?"),("must-have","What does a new contractor actually need on day one?"),("year-one","What should a new contractor budget for a website in year one?"),("skip","What can a new business skip for now?"),("no-reviews","How do you build trust on a new site with no reviews yet?"),("upgrade","When should you spend more on your website?")],
+ "faqs":[("Should a new contractor build their own website to save money?","You can, and some owners do fine with it. Just count your time as part of the cost. Writing copy, setting up page titles, connecting a form and getting the site to load fast on a phone can take many evenings in your first months, which is also when you are chasing licenses, insurance and your first customers. If those hours are better spent quoting jobs, paying for a simple done for you site is often the cheaper choice."),
+  ("Do I need a website before my business has any customers?","Yes, it helps to have one from the start. Homeowners who find you on Google, a yard sign or a truck wrap will usually look you up before they call, and a real site with your services, service area and phone number makes a new company look established. It also gives Google time to find and trust your site while you build up jobs and reviews.")],
+ "body":"""
+<p>You just got your license, your insurance and maybe your first truck. Now you need a website, and the quotes are all over the place. One person says a few hundred dollars, another says ten thousand. For a brand new business with no steady cash flow yet, the right contractor website cost looks different than it does for a shop that has been running for twenty years. This guide covers what a new plumbing, HVAC, roofing, electrical, landscaping, cleaning or painting company should spend on a website in year one, what to buy first and what can wait.</p>
+
+<h2 id="why-different">Why is contractor website cost different for a new business?</h2>
+<p>An established company already has reviews, a stack of job photos, repeat customers and a clear idea of which services make money. A new business has none of that yet. That changes what a website needs to do and how much it makes sense to spend.</p>
+<ul>
+<li><b>Cash is tight.</b> Every dollar spent on a website in month one is a dollar not spent on tools, fuel or insurance.</li>
+<li><b>Your services will change.</b> Most new owners learn in the first year which jobs they want more of and which they want to stop doing. A big custom site built around a guess gets outdated fast.</li>
+<li><b>You have little to show.</b> A huge site with empty galleries and no reviews can look worse than a small, tidy one.</li>
+</ul>
+<p>So the goal in year one is not the fanciest site. It is a site that looks professional, loads fast, tells people what you do and where, and makes calling you easy, at a cost that does not hurt your cash flow. If you want the general price ranges for all business sizes, our guide on <a href="/blog/how-much-does-a-contractor-website-cost">how much a contractor website costs</a> covers them.</p>
+
+<h2 id="must-have">What does a new contractor actually need on day one?</h2>
+<p>Keep the first version simple. These are the pieces that matter for getting your first calls:</p>
+<ol>
+<li><b>Your own domain name.</b> Register it in your name, not a designer's. Domains commonly cost somewhere in the range of $10 to $30 a year. It goes on your truck, cards and invoices, so pick it once and keep it.</li>
+<li><b>A short, focused site.</b> About five pages: home, services, about, reviews and contact. Our post on <a href="/blog/how-many-pages-contractor-website">how many pages a contractor website needs</a> explains why that is enough to start.</li>
+<li><b>A tap to call button on mobile.</b> Most homeowners will find you on a phone. Your number should be one tap away on every page.</li>
+<li><b>A simple request form</b> that sends leads to your phone or email, tested so you know it works.</li>
+<li><b>Your service area.</b> Name the towns you serve so both people and Google know where you work.</li>
+<li><b>A Google Business Profile.</b> It is free, and for many new contractors it brings in the first calls. Link it to your site so the two support each other.</li>
+</ol>
+<p>That list covers what a homeowner needs to trust you and reach you. Anything beyond it can come later.</p>
+
+<h2 id="year-one">What should a new contractor budget for a website in year one?</h2>
+<p>There is no single right number, but here is a practical way to think about your first year contractor website cost. These are common ranges, not quotes.</p>
+<ul>
+<li><b>Do it yourself:</b> the lowest cash cost, usually a builder subscription plus your domain. The real price is your time, and the site often lacks basic SEO setup.</li>
+<li><b>Freelancer or agency one-time build:</b> commonly from the low thousands upward, paid before launch. Hosting, changes and SEO are often extra.</li>
+<li><b>Done for you monthly plan:</b> a smaller setup fee and a fixed monthly amount that covers hosting and updates.</li>
+</ul>
+<p>For a new business, spreading the cost out usually makes more sense than paying thousands upfront. You keep cash in the business while you find out which services and towns bring in the best work. Our comparison of <a href="/blog/contractor-website-cost-monthly-vs-one-time">monthly plans vs one-time builds</a> walks through the math over one, three and five years, and the <a href="/contractor-website-cost-calculator">contractor website cost calculator</a> lets you plug in your own numbers.</p>
+<p>A simple rule: think about the value of one average job for your trade. If your website costs less per month than one job brings in, and it helps you land even one extra job a month, it is paying for itself.</p>
+
+<h2 id="skip">What can a new business skip for now?</h2>
+<p>New owners often get sold things they do not need yet. These can usually wait until you have steady work:</p>
+<ul>
+<li><b>Big custom designs.</b> Fancy animations and custom graphics look nice but do not make the phone ring.</li>
+<li><b>Dozens of pages.</b> A page for every service in every town is a later step, once you know which ones pay.</li>
+<li><b>Paid ads on day one.</b> Ads send traffic to your site, so get the site and your Google Business Profile right first. A weak site wastes ad money.</li>
+<li><b>Long contracts.</b> Your business will change a lot in year one. Avoid anything that locks you in for a year or more.</li>
+<li><b>Extra software.</b> Online booking tools, chat widgets and add-ons can come later. A working phone number and form are enough to start.</li>
+</ul>
+
+<h2 id="no-reviews">How do you build trust on a new site with no reviews yet?</h2>
+<p>Every company starts with zero reviews. You can still look trustworthy from the first day:</p>
+<ul>
+<li><b>Show your license and insurance.</b> Put your license number on the site where your state requires it, and say that you are insured.</li>
+<li><b>Use real photos.</b> A photo of you, your truck and your first few jobs beats stock images of strangers.</li>
+<li><b>Tell your story.</b> Where you trained, how long you have worked in the trade and why you started your own company. Experience counts even if the business is new.</li>
+<li><b>Be clear about how you work.</b> Your hours, how fast you usually respond and whether you give free estimates.</li>
+<li><b>Ask every early customer for a review.</b> Our guide on <a href="/blog/get-more-google-reviews">getting more Google reviews</a> shows simple ways to ask.</li>
+</ul>
+<p>Never post made up reviews or fake photos. Homeowners notice, and it can get your Google Business Profile in trouble. Honest and new beats fake and polished.</p>
+
+<h2 id="upgrade">When should you spend more on your website?</h2>
+<p>Once the basics are working, add spending in steps, based on what you see:</p>
+<ol>
+<li><b>When people find you but you want more of them,</b> put money into local search: more service pages, town pages and Google Business Profile work. Our page on <a href="/local-seo-for-contractors">local SEO for contractors</a> explains what that involves.</li>
+<li><b>When you can handle more jobs than you are getting,</b> consider ads, with tracking and quick follow up so you can see what each lead costs.</li>
+<li><b>When your services change,</b> update the site so it matches the work you actually want.</li>
+</ol>
+<p>This is how we built our plans at SitesThatBook. You can start with the Launch plan at $349 setup and $99 a month, with hosting, 2 content updates and 2 SEO blog posts every month, no contracts, and your site live 48 hours after you fill the onboarding form. When you are ready for more, add Get Found for $149 a month ($248 a month total) for Google Business Profile and local search work, or Get Booked for $499 a month on top of that ($747 a month total) for ads management and follow up tools. If you do not love your site on the launch call and we cannot fix it on the call, you get your setup fee back.</p>
+<p>See the full <a href="/pricing">contractor website cost and plans</a>, or <a href="/get-started">get started here</a> and have your new business online this week.</p>
+"""},
+
+{
  "slug":"plumbing-website-template-vs-done-for-you","date":"2026-12-11",
  "tag":"Website tips",
  "read":7,
