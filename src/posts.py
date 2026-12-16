@@ -235,11 +235,11 @@ POSTS = [
  "slug":"construction-seo-general-contractors","date":"2026-12-07",
  "tag":"Local SEO",
  "read":7,
- "title":"Construction SEO: A Plain Guide for General Contractors",
- "h1":"<em>Construction SEO</em>: a plain guide for general contractors",
- "desc":"Construction SEO in plain English: how general contractors get found on Google for remodels, additions and new builds in the towns they work.",
- "answer":"Construction SEO is the work of getting your general contracting company found on Google when owners search for the projects you build, in the places you build them. For most GCs it comes down to four things: a page for each type of project you want, real project pages tied to real towns, a complete Google Business Profile, and steady reviews and local mentions.",
- "toc":[("what","What is construction SEO, in plain terms?"),("different","Why is construction SEO different from SEO for other trades?"),("searches","What do people search for when they need a general contractor?"),("pages","Which pages does a construction SEO plan need?"),("projects","How do project pages help construction SEO?"),("google","What should a general contractor fix on Google Business Profile?"),("time","How long does construction SEO take, and how do you track it?")],
+ "title":"SEO for General Contractors: A Plain Guide",
+ "h1":"<em>SEO for general contractors</em>: a plain guide",
+ "desc":"SEO for general contractors in plain English: how GCs get found on Google for remodels, additions and new builds, plus local SEO and construction SEO basics.",
+ "answer":"SEO for general contractors, also called construction SEO, is the work of getting your general contracting company found on Google when owners search for the projects you build, in the places you build them. For most GCs it comes down to four things: a page for each type of project you want, real project pages tied to real towns, a complete Google Business Profile, and steady reviews and local mentions.",
+ "toc":[("what","What is construction SEO, in plain terms?"),("different","Why is construction SEO different from SEO for other trades?"),("searches","What do people search for when they need a general contractor?"),("pages","Which pages does a construction SEO plan need?"),("projects","How do project pages help construction SEO?"),("google","What should a general contractor fix on Google Business Profile?"),("local","What is local SEO for general contractors?"),("time","How long does construction SEO take, and how do you track it?")],
  "faqs":[("Should a general contractor do SEO or just run ads?","They do different jobs. Ads put you in front of searchers right away but stop the day you stop paying. SEO builds slowly but keeps bringing in searches without a cost per click. Many GCs use ads to fill gaps while their pages and profile build up, then lean on organic search once it starts producing steady leads."),
   ("Can I do construction SEO myself?","Yes, much of it is organizing what you already have: writing clear service pages, documenting finished jobs, keeping your Google Business Profile current and asking happy clients for reviews. The hard part is consistency. Owners who stick with it for months usually see more from it than owners who make one big push and stop.")],
  "body":"""
@@ -305,6 +305,9 @@ POSTS = [
 <li><b>Reviews.</b> Ask every happy client, and reply to each review. Reviews that mention the project type and town are especially helpful.</li>
 </ol>
 <p>The map side of search has its own rules, which we cover in our guide to <a href="/local-seo-for-contractors">local SEO for contractors</a> and in <a href="/blog/rank-in-google-map-pack">how to rank in the Google map pack</a>.</p>
+
+<h2 id="local">What is local SEO for general contractors?</h2>
+<p>Local SEO is the part of SEO for general contractors that gets you into the map results and the searches with a town name in them, like "kitchen remodeler in Aurora" or "general contractor near me". It rests on three things working together: a complete Google Business Profile in the right primary category, a website with a page for each service and the towns you build in, and steady reviews from finished jobs. Your name, address and phone number should match everywhere they appear. We cover the details in <a href="/local-seo-for-contractors">local SEO for contractors</a>, and you can see what a GC site built for this looks like on our <a href="/general-contractor-website-design">general contractor website design</a> page.</p>
 
 <h2 id="time">How long does construction SEO take, and how do you track it?</h2>
 <p>SEO is slow by nature. Fixing your profile and the basics on your site can make a difference within weeks, but ranking for competitive project searches in a busy metro usually takes months of steady work. There is no honest way to promise a specific ranking by a specific date.</p>

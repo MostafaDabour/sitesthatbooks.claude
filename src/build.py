@@ -922,10 +922,10 @@ def services():
       "Local SEO for contractors")
 
     service_page("google-ads-for-contractors",
-      "Google Ads for Contractors and Home Services | SitesThatBook",
-      "Managed Google Ads for home service businesses with CRM, instant lead follow up and missed call text back. Get Booked plan $747/month total plus ad spend.",
-      "Google Ads for contractors","Google Ads, CRM and follow up that <em>book jobs on demand</em>",
-      "SEO takes time. Google Ads can put you in front of searchers as soon as your campaign is live. Our Get Booked plan runs your campaign, follows up with every lead in seconds and texts back missed calls so no job slips away.",
+      "Google Ads for Home Service Businesses | SitesThatBook",
+      "Google Ads for home service businesses and contractors: managed campaigns, CRM, instant lead follow up and missed call text back. $747/month total plus ad spend.",
+      "Google Ads for home service businesses","Google Ads for home service businesses that <em>book jobs on demand</em>",
+      "SEO takes time. Google Ads for home services can put you in front of searchers as soon as your campaign is live. Our Get Booked plan runs your campaign, follows up with every lead in seconds and texts back missed calls so no job slips away.",
       f'''<section class="section"><div class="wrap"><div class="section-head"><h2>What Get Booked includes</h2></div><div class="grid g2">
 <div class="card"><h3>Managed Google Ads campaign</h3><p>Keyword research, ad copy, location targeting and ongoing optimization, run by a team with over 14 years in paid media.</p></div>
 <div class="card"><h3>CRM with instant follow up</h3><p>Every form lead gets a text right away, so you reach them before your competitors do.</p></div>
@@ -950,7 +950,9 @@ def services():
        ("Do I need the Launch plan first?","Yes. Get Booked is added to Launch so your ads send people to a site built to convert."),
        ("Can I pause ads in slow seasons?","Yes. We can lower or pause spend anytime."),
        ("How fast do Google Ads bring calls?","Ads can show the same day the campaign goes live. The first weeks are used to learn which keywords and hours bring booked jobs, then we cut waste and scale what works."),
-       ("Which trades do you run Google Ads for?","HVAC, plumbing, roofing, electrical, garage door, landscaping, cleaning, pest control, painting and pressure washing companies.")],
+       ("Which trades do you run Google Ads for?","HVAC, plumbing, roofing, electrical, garage door, landscaping, cleaning, pest control, painting, pressure washing and general contractors."),
+       ("How much should a home service business spend on Google Ads?","It depends on your trade, your area and how many jobs you can take on. Clicks for emergency repair searches cost more than for routine work. We recommend a starting budget for your market, track calls and booked jobs from day one, and adjust spend based on cost per booked job, not clicks."),
+       ("Are Google Ads worth it for home services?","For most home service businesses, yes, when the campaign targets buying searches in your service area, blocks wasted clicks and sends people to a site built to get calls. Without call tracking and fast follow up, much of the spend is wasted.")],
       "Google Ads management for contractors")
 
 def compare_page():

@@ -67,8 +67,8 @@ TRADES = [
 {
  "slug":"roofing-websites","name":"Roofing","who":"roofers","icon":"roofing",
  "kw":"Roofing website design",
- "title":"Roofing Website Design That Wins Estimates | SitesThatBook",
- "meta":"Roofing website design with galleries, storm damage and financing pages. Done for you, $349 setup, $99/month, live in 48 hours.",
+ "title":"Roofing Website Design: Websites for Roofers | SitesThatBook",
+ "meta":"Roofing website design and websites for roofers: galleries, storm damage and financing pages. Done for you, $349 setup, $99/month, live in 48 hours.",
  "h1":"Roofing website design that <em>wins estimates</em>",
  "lede":"A roof is one of the biggest checks a homeowner writes. They research, compare and look for proof. Our roofing website design shows that proof clearly and turns visits into inspection requests.",
  "searches":["roofers near me","roof replacement cost","storm damage roof repair","free roof inspection","metal roofing contractor"],
@@ -88,11 +88,28 @@ TRADES = [
  ],
  "pages":["Home with free inspection offer","Services: replacement, repair, storm damage, gutters","About with certifications","Reviews and project gallery","Contact with inspection form"],
  "example":("Example booking alert","Free inspection, hail damage","Sat 10:00 AM"),
+ "extra":'<section class="section" id="roofing-guide"><div class="wrap" style="max-width:860px"><div class="prose">'
+ '<span class="eyebrow">Websites for roofers</span>'
+ '<h2>What do the best roofing websites have in common?</h2>'
+ '<p>The best roofing websites do a few things well. They show real roofs the company finished, they make the free inspection offer obvious, and they answer the questions homeowners worry about before they call:</p>'
+ '<ul><li><b>Project photos above the fold.</b> Real roofs, ideally before and after, from your own jobs.</li>'
+ '<li><b>A free inspection form that qualifies.</b> Address, roof age and the problem, so you know what you are driving to.</li>'
+ '<li><b>Storm damage and insurance help.</b> A plain step by step section on how you work with claims.</li>'
+ '<li><b>Financing shown early.</b> A monthly payment option keeps a replacement from being pushed to next year.</li>'
+ '<li><b>Proof you are local and licensed.</b> License, insurance, manufacturer certifications, warranty terms and reviews, so you stand apart from storm chasers.</li>'
+ '<li><b>Every town you roof in.</b> Written out so Google can match you to local searches.</li></ul>'
+ '<p>See more examples in <a href="/blog/best-roofing-website-designs">best roofing website designs</a>.</p>'
+ '<h2>How much does a roofing website cost?</h2>'
+ '<p>Common US ranges: a DIY builder runs about $20 to $50 a month plus your time, a freelancer often charges $1,000 to $5,000 upfront, and an agency commonly charges $3,000 to $15,000 or more, with hosting, changes and SEO billed on top. These are market ranges, not quotes. Our roofing website design is $349 to set up and $99 a month, with hosting, 2 content updates and 2 SEO blog posts a month included and no contract. Run your own numbers in the <a href="/contractor-website-cost-calculator">contractor website cost calculator</a>.</p>'
+ '<h2>Roofing website design pricing: what should be included?</h2>'
+ '<p>Whatever you pay, check that the price covers the copy, hosting and SSL, your domain, a mobile first design, an inspection form, ongoing changes and some SEO content. Many cheap quotes leave out the writing and the updates, and those are what make a roofing website bring in calls month after month. Compare the main options in <a href="/contractor-website-services-compared">contractor website services compared</a>.</p>'
+ '</div></div></section>',
  "faqs":[
   ("Can my roofing website show before and after photos?","Yes. Send your project photos with the onboarding form and we build a gallery section. We compress the images so the site stays fast."),
   ("Do roofing websites need a storm damage page?","If you do insurance work, yes. It is one of the highest intent searches in roofing after a storm, and a clear process section builds trust fast."),
   ("How long until my roofing site ranks?","Local rankings usually take a few months and depend on competition, reviews and your Google Business Profile. The site is built on a solid SEO base from day one, and the Get Found plan speeds up map pack results."),
   ("Can you show financing on my site?","Yes. Tell us your financing partner and terms in the onboarding form and we add a financing section and callouts."),
+  ("How much does a roofing website cost?","With SitesThatBook it is $349 setup and $99 a month with hosting, updates and SEO blog posts included. Freelancers commonly charge $1,000 to $5,000 upfront and agencies $3,000 to $15,000 or more, plus monthly fees."),
  ],
 },
 {
@@ -129,8 +146,8 @@ TRADES = [
 {
  "slug":"garage-door-websites","name":"Garage Door","who":"garage door companies","icon":"garage",
  "kw":"Garage door website design",
- "title":"Garage Door Company Website Design | SitesThatBook",
- "meta":"Garage door company website design for spring repair, openers and new doors. Done for you, $349 setup, $99/month, live in 48 hours.",
+ "title":"Garage Door Website Design | SitesThatBook",
+ "meta":"Garage door website design and web design services for garage door companies: spring repair, openers, new doors. $349 setup, $99/month, live in 48 hours.",
  "h1":"Garage door website design that <em>books repairs</em>",
  "lede":"A broken spring traps a car and wrecks someone's morning. They search, call and book fast. Our garage door website design puts your number in front of them first.",
  "searches":["garage door repair near me","broken garage door spring","garage door opener installation","new garage door cost","garage door off track"],
@@ -152,6 +169,22 @@ TRADES = [
   "video":{"id":"sgt0svxYWLw","title":"When your nephew builds your garage door website","thumb":"https://i.ytimg.com/vi/sgt0svxYWLw/hq2.jpg",
   "head":"Sound familiar?","text":"A lot of garage door companies are running on a site a relative built years ago. It looks fine to you, but a homeowner with a car stuck behind a broken spring needs your number, your service area and proof you show up fast, all in the first screen. That is the job of a garage door website."},
  "example":("Example booking alert","Broken spring, car stuck inside","8:05 AM . Today"),
+ "extra":'<section class="section" id="garage-door-guide"><div class="wrap" style="max-width:860px"><div class="prose">'
+ '<span class="eyebrow">Web design for garage door companies</span>'
+ '<h2>What should a garage door company website include?</h2>'
+ '<p>Most garage door jobs start with a problem that cannot wait: a broken spring, a door off track, an opener that died. The website that wins is the one that loads fast and makes calling easy. The rest of the site wins the bigger jobs, like new doors and openers:</p>'
+ '<ul><li><b>A call button that is always visible.</b> On phones it should sit at the bottom of the screen on every page.</li>'
+ '<li><b>Separate pages for repair and new doors.</b> Spring repair, opener repair and installation, off track doors and new garage doors are searched differently.</li>'
+ '<li><b>Real photos and a real service area.</b> Your trucks, your techs and your finished doors set you apart from national lead sites.</li>'
+ '<li><b>A quote form for new doors.</b> Door size, style and timeline, so you can price before the visit.</li>'
+ '<li><b>Reviews and warranty details.</b> Homeowners want to know the spring will hold and who stands behind it.</li></ul>'
+ '<h2>Garage door website design cost</h2>'
+ '<p>Common US ranges: a DIY website builder runs about $20 to $50 a month plus your time, freelancers often charge $1,000 to $5,000 upfront, and agencies $3,000 to $15,000 or more. These are market ranges, not quotes. Our garage door website design is $349 setup and $99 a month with hosting, updates and 2 SEO blog posts a month included, live 48 hours after onboarding. Compare options in <a href="/contractor-website-services-compared">contractor website services compared</a>.</p>'
+ '<h2>Website builder or done for you?</h2>'
+ '<p>A website builder for garage door companies gives you templates; you still write every page and keep it updated. A done-for-you site is written for garage door work and your towns, and you review it on a launch call. If you are weighing the two, read <a href="/done-for-you-vs-website-builder">done for you vs website builder</a>.</p>'
+ '<h2>What is the best way to advertise a garage door business?</h2>'
+ '<p>Most garage door companies get the best return from a fast website, a complete Google Business Profile with steady reviews, and Google Ads or Local Services Ads for emergency repair searches. We cover each in our guide to <a href="/blog/garage-door-company-marketing">garage door company marketing</a>.</p>'
+ '</div></div></section>',
  "faqs":[
   ("Do you build websites for garage door repair companies?","Yes. Garage door is one of our core trades. We set up repair and new door paths, a gallery, a quote form and your full service area."),
   ("Can I show the door brands I install?","Yes. Tell us the brands in the onboarding form and we add them to the services and gallery sections."),

@@ -8,10 +8,10 @@ COMPARES = [
  "slug": "sitesthatbook-vs-jobber-website",
  "name": "Jobber",
  "short": "Jobber website",
- "title": "Jobber Website vs SitesThatBook for Contractors",
- "meta": "Jobber's built-in website builder compared with a done-for-you SitesThatBook site for home service pros: setup, cost, SEO and when to use both.",
- "h1": "Jobber website vs <em>SitesThatBook</em>",
- "lede": "Jobber includes a website builder with its field service software. Here is an honest look at when that is enough and when a done-for-you site makes more sense.",
+ "title": "Jobber Website Builder vs SitesThatBook (2026)",
+ "meta": "Jobber website builder compared with a done-for-you SitesThatBook site for home service pros: what it includes, cost, SEO and when to use both.",
+ "h1": "Jobber website builder vs <em>SitesThatBook</em>",
+ "lede": "The Jobber website builder comes included with Jobber's field service software. Here is an honest look at when that is enough and when a done-for-you site makes more sense.",
  "answer": "If you already pay for Jobber and just need a simple online presence, its included website builder is a reasonable start at no extra cost. If you want a site that is written for your trade, built for you, and grows with monthly SEO content, SitesThatBook does that work for you. Many owners keep Jobber for scheduling and invoicing and use a separate site to win the work.",
  "rows": [
   ("What it is", "A website builder included inside Jobber's field service software", "A done-for-you website service for home service businesses"),
@@ -37,6 +37,7 @@ COMPARES = [
  "both": "Yes. Jobber is excellent at scheduling, quotes, invoicing and payments. Your SitesThatBook site can link to your Jobber online request form or client hub, so you keep your Jobber workflow and still get a site built to win the job.",
  "faqs": [
   ("Is the Jobber website builder free?", "Jobber says its website builder is included with every Jobber plan at no additional cost. You still need a paid Jobber plan: Core was listed at $49 a month billed monthly in October 2026, with cheaper yearly billing and promotions that change often. Check Jobber's pricing page for the current offer and what it renews at."),
+  ("Is the Jobber website builder good enough for contractors?", "For a simple online presence, often yes, especially if you already pay for Jobber. It gets you a basic site connected to your Jobber request form. It is less suited if you want pages written for each service and town, regular SEO blog posts, or someone else doing the writing and updates. That is the gap a done-for-you site fills."),
   ("Can I use SitesThatBook if I use Jobber?", "Yes. We build your website, and you keep using Jobber for scheduling, quotes and invoicing. We can link your site to your Jobber request form."),
   ("Which one is better for SEO?", "Both give you a site Google can read. The difference is effort: with Jobber you write and expand the content yourself, while SitesThatBook writes service and city content for you and adds 2 SEO blog posts every month."),
  ],
