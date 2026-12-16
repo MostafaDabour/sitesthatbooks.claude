@@ -1,5 +1,89 @@
 POSTS = [
 {
+ "slug":"hvac-maintenance-plan-website","date":"2026-12-16",
+ "tag":"Website tips",
+ "read":7,
+ "title":"HVAC Website Design That Sells Maintenance Plans",
+ "h1":"<em>HVAC website design</em> that sells maintenance plans, not just repairs",
+ "desc":"HVAC website design that sells maintenance plans: how to build the plan page, show pricing, add online sign up and offer the plan at the right moments.",
+ "answer":"HVAC website design sells maintenance plans when the plan has its own page, the price and visits are spelled out, and a homeowner can sign up in a minute without calling. Then the site offers the plan at the right moments: on repair and tune up pages, after a form is sent, and in the slow months when people have time to think about it.",
+ "toc":[("why","Why should your HVAC website design sell maintenance plans?"),("page","What goes on a maintenance plan page that converts?"),("price","Should you show maintenance plan prices on your website?"),("signup","How do homeowners sign up for a plan online?"),("placement","Where else should your site offer the plan?"),("keep","How does your website help keep members renewing?"),("track","How do you know if the plan page is working?")],
+ "faqs":[("Should I offer more than one maintenance plan level?","Two or three levels can work well, for example one system versus a whole home, or a basic plan versus one with extra perks. More than three tends to slow people down, because they start comparing instead of signing up. Whatever you offer, show the levels side by side on one page with the differences in plain words, and mark the one most homeowners pick."),
+  ("Can a maintenance plan page rank on Google by itself?","It can show up for searches like HVAC maintenance plan or AC tune up plan plus your town, especially if the page names your service area and explains the plan in detail. Most plan sign ups still come from people already on your site or past customers, so treat search traffic as a bonus and make sure the page is linked from your service pages and home page.")],
+ "body":"""
+<p>Most HVAC companies have a maintenance plan. Far fewer have a website that actually sells it. The plan is often a single line at the bottom of the home page that says "ask about our maintenance plan," and that is where the sales stop. Good HVAC website design treats the plan like a product: it gets its own page, a clear price, an easy way to join and a few well placed reminders across the site. This guide covers how to set that up so your website brings in plan members, not just one-time repair calls.</p>
+<p>If you want the bigger picture of what a full heating and cooling site needs, our guide on <a href="/blog/what-should-an-hvac-website-include">what an HVAC website should include</a> covers every section.</p>
+
+<h2 id="why">Why should your HVAC website design sell maintenance plans?</h2>
+<p>Repair calls depend on the weather. Plan members do not. Every member is booked work in the spring and fall, a customer who is more likely to call you first when something breaks, and a household you already know when the system needs replacing.</p>
+<p>Your website matters here because a plan is a considered purchase. Nobody signs up in a panic at 10 p.m. They sign up when they have a minute to read what they get, check the price and decide it is worth it. If that information is missing, they move on, and the techs in the field end up explaining the plan from scratch at every visit.</p>
+<p>We covered how to market tune ups and plans during quiet months in <a href="/blog/hvac-slow-season-marketing">HVAC marketing ideas for the slow season</a>. Here the focus is the website itself: the page, the sign up and the places the offer shows up.</p>
+
+<h2 id="page">What goes on a maintenance plan page that converts?</h2>
+<p>A plan page has one job: answer every question a homeowner has, then make joining easy. Build it in this order:</p>
+<ol>
+<li><b>A plain headline that says the benefit.</b> Something like "Keep your system running all year with two tune ups and priority service." Avoid clever names on their own. If your plan has a brand name, put the plain description right under it.</li>
+<li><b>Who it is for.</b> One or two lines: homeowners with central air, a furnace, a heat pump, or all of them. Say whether it covers one system or the whole home.</li>
+<li><b>What a member gets.</b> A short list: how many visits a year, what each visit includes, and the perks you really offer, such as priority scheduling, no overtime fee or a repair discount. Only list perks you will honor every time.</li>
+<li><b>What happens at a visit.</b> A short checklist in everyday words (filters, coils, drains, electrical connections, safety checks). It shows the visit is real work, not a quick look.</li>
+<li><b>The price and how billing works.</b> Monthly, yearly or both, and how to cancel. More on this below.</li>
+<li><b>The sign up button.</b> Near the top and again at the bottom, so nobody has to scroll back up.</li>
+<li><b>A short FAQ.</b> Can I cancel? What if I move? Does it cover a second system? Do you work on my brand?</li>
+</ol>
+
+<h2 id="price">Should you show maintenance plan prices on your website?</h2>
+<p>For most companies, yes. Repairs are hard to price online because every problem is different. A maintenance plan is the opposite: the same visits and perks for every member. That makes it one of the few things an HVAC company can price clearly on a website, and a clear price removes the main reason people put off joining.</p>
+<p>A few ways to show it well:</p>
+<ul>
+<li><b>Show the monthly and yearly amount</b> if you offer both, and say which one saves money.</li>
+<li><b>Compare it to what they would pay anyway.</b> If a plan costs about the same as two separate tune ups at your published price, say so in plain words. Use your own real numbers, never made up savings.</li>
+<li><b>Say how cancelling works.</b> "Cancel anytime" or "renews yearly, cancel before your renewal date" removes a common worry.</li>
+<li><b>Use a side by side table</b> if you have more than one level, with the most popular level marked.</li>
+</ul>
+<p>If you truly cannot publish a price, at least give a starting point or explain what the price depends on, such as the number of systems. "Call for pricing" on its own turns a quick decision into a chore.</p>
+
+<h2 id="signup">How do homeowners sign up for a plan online?</h2>
+<p>The easier the sign up, the more members you get. You have a few options, from simple to full featured:</p>
+<ul>
+<li><b>A short request form.</b> Name, phone, address, number of systems and preferred plan level. Your office calls back to confirm and take payment. This is the easiest to set up and works fine for most small and mid size companies.</li>
+<li><b>A form plus a booking link</b> so the new member can pick a time for their first tune up right away. Getting the first visit on the calendar makes the sign up feel real.</li>
+<li><b>Full online payment</b> through your field service software or a payment link, so the member joins and pays in one step. If your software offers this, link to it from the plan page rather than building something separate.</li>
+</ul>
+<p>Whatever you pick, keep the form short and test it on a phone. Send the lead to a person who will call back the same day. A homeowner who asked to join and heard nothing for a week rarely asks again.</p>
+
+<h2 id="placement">Where else should your site offer the plan?</h2>
+<p>A great plan page does nothing if nobody finds it. Put a short offer, one or two lines and a button, in the places where homeowners are already thinking about their system:</p>
+<ul>
+<li><b>Tune up pages.</b> Anyone reading about a single tune up is the perfect plan prospect. Show what they would get by joining instead.</li>
+<li><b>Repair pages.</b> After explaining the repair service, add a line like "Members get priority scheduling and a repair discount."</li>
+<li><b>The thank you page</b> after someone sends a form. They already trust you enough to reach out, so a short plan mention there is natural.</li>
+<li><b>The home page</b> in the slow months. In spring and fall, when emergency calls drop, move the plan offer up to the first screen.</li>
+<li><b>The main menu.</b> Give the plan its own menu item so returning customers can find it without searching.</li>
+</ul>
+<p>Keep the offer small on emergency pages. Someone with no heat wants a tech, not a sales pitch. One line near the bottom is enough there.</p>
+<p>This is also where your <a href="/local-seo-for-contractors">local SEO for contractors</a> work pays off. Your Google Business Profile can link to the plan page and you can post plan details there during tune up season, so homeowners who find you on the map see the offer too.</p>
+
+<h2 id="keep">How does your website help keep members renewing?</h2>
+<p>Selling the plan once is only half of it. Your site can make staying a member easier too:</p>
+<ul>
+<li><b>A member page or section</b> that explains how to book the next visit, what perks they have and who to call. Link it in renewal reminders and on your invoices.</li>
+<li><b>An easy way to book tune ups</b> online, so members do not have to call during busy weeks.</li>
+<li><b>Clear contact details for billing questions</b>, so a card change does not turn into a cancellation.</li>
+</ul>
+
+<h2 id="track">How do you know if the plan page is working?</h2>
+<p>You do not need fancy reports. Check a few simple things each month:</p>
+<ol>
+<li>How many people visited the plan page.</li>
+<li>How many plan sign up forms came in, and how many became paying members.</li>
+<li>Which pages sent visitors to the plan page, so you know where the offer is working.</li>
+<li>How many members renewed versus cancelled.</li>
+</ol>
+<p>If plenty of people visit but few sign up, the page is usually missing a clear price, the form is too long, or nobody is calling back fast enough. If almost nobody visits, the plan needs more links from your service pages and home page.</p>
+<p>If you want an HVAC site that is built around repairs, replacements and plans from day one, see our <a href="/hvac-websites">HVAC website design</a> page. The Launch plan is $349 setup plus $99 a month, and your site goes live 48 hours after you send the onboarding form. You can see every plan on our <a href="/pricing">pricing</a> page, or <a href="/get-started">get started here</a>.</p>
+"""
+},
+{
  "slug":"new-contractor-business-website-cost","date":"2026-12-14",
  "tag":"Pricing",
  "read":7,
