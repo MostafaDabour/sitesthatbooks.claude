@@ -26,6 +26,7 @@ SETUP, MONTHLY = "$349", "$99"
 INDEXNOW_KEY = "5f8f7277582d7fbfae0c523aa3bbef1e"
 GA4_ID = "G-B4F43GR07E"
 META_PIXEL_ID = "1031461002806380"
+CLARITY_ID = "ztv2wims5k"
 # Form delivery. Fill these 3 values, rebuild, redeploy.
 GHL_WEBHOOK = "https://services.leadconnectorhq.com/hooks/20s74Ma9bI9VvC7iqVW3/webhook-trigger/50e0a686-1484-46b6-8f98-1bdac1dab51f"
 CLOUDINARY_CLOUD = "lfktoefi"
@@ -167,6 +168,12 @@ def ga_tag():
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','{GA4_ID}');
 document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a){{gtag('event','click_to_call',{{link_url:a.getAttribute('href'),page_path:location.pathname}});}}}});</script>'''
 
+def clarity_tag():
+    # Microsoft Clarity (heatmaps and session recordings). Queue is set up at once, the script loads late like GA so page speed is not hurt.
+    if MODE != "deploy" or not CLARITY_ID:
+        return ""
+    return f'''<script>(function(c,l,a,r,i){{c[a]=c[a]||function(){{(c[a].q=c[a].q||[]).push(arguments)}};({LOAD_LATE})(function(){{var t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;var y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);}});}})(window,document,"clarity","script","{CLARITY_ID}");</script>'''
+
 def meta_pixel():
     if MODE != "deploy" or not META_PIXEL_ID:
         return ""
@@ -196,6 +203,7 @@ def page(path, title, desc, body, active="", schema=None, og_type="website", pri
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 {ga_tag()}
 {meta_pixel()}
+{clarity_tag()}
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{canonical}">
@@ -1176,6 +1184,7 @@ def legal():
 <p>Last updated {date.today().strftime("%B %d, %Y")}.</p>
 <p>This policy explains how SitesThatBook ("we", "us") collects and uses information when you visit sitesthatbook.com or use our services.</p>
 <h2>Information we collect</h2><ul><li>Details you submit in our forms, such as your name, business name, phone, email, service area and notes.</li><li>Files you send us, such as logos and photos, to build your website.</li><li>Basic usage data, such as pages visited, device and browser type, collected through analytics tools.</li></ul>
+<h2>Analytics and session recording</h2><p>We use Google Analytics and Microsoft Clarity to understand how visitors use our website. Microsoft Clarity records how you move, click and scroll on our pages, and builds heatmaps, so we can improve the site. These tools use cookies and similar technology and may collect your device, browser and approximate location. Form fields are masked and we do not use this data to identify you. Microsoft processes Clarity data as described in the <a href="https://privacy.microsoft.com/privacystatement" rel="noopener" target="_blank">Microsoft Privacy Statement</a>.</p>
 <h2>How we use it</h2><ul><li>To build, host and maintain your website.</li><li>To contact you about your project by phone, text or email.</li><li>To improve our website and services.</li></ul>
 <h2>Text messages</h2><p>If you give us your mobile number, we may text you about your project. Message and data rates may apply. Reply STOP to opt out at any time. We do not sell or share your mobile number with third parties for marketing.</p>
 <h2>Sharing</h2><p>We do not sell your personal information. We share it only with service providers that help us run our business, such as hosting, form and CRM tools, and only as needed to deliver our services.</p>
