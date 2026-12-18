@@ -1,5 +1,93 @@
 POSTS = [
 {
+ "slug":"local-seo-contractors-several-towns","date":"2026-12-18",
+ "tag":"Local SEO",
+ "read":7,
+ "title":"Local SEO for Contractors Who Serve Several Towns",
+ "h1":"<em>Local SEO for contractors</em> who serve several towns, not just one",
+ "desc":"Local SEO for contractors who work in several towns: how to rank beyond your home base with your profile, town pages, reviews and local links.",
+ "answer":"Local SEO for contractors who serve several towns works in layers. Your Google Business Profile usually ranks best near your real address, so for towns farther out you lean on your website: a clear service area, a few honest town pages for the places that matter most, reviews and photos from jobs there, and mentions from local sites in each town.",
+ "toc":[("why","Why is it harder to rank in towns farther from your shop?"),("pick","Which towns should you focus on first?"),("profile","How should you set up your Google Business Profile service area?"),("pages","What does a town page need to actually rank?"),("proof","How do reviews and job photos help you rank in each town?"),("links","How do you build local SEO for contractors town by town?"),("avoid","What local SEO shortcuts should contractors avoid?"),("track","How do you track which towns are working?")],
+ "faqs":[("How many town pages should a contractor website have?","Start with the two to five towns that bring in the most work or the jobs you want most, and only add more when you have real content for them: local jobs, photos, reviews and details about working there. Ten strong town pages do more than fifty pages with nothing but a swapped town name."),
+  ("Can I rank in a town where I have no office?","Yes, through regular search results and your website, and sometimes in the map too if the town is close enough. The map pack leans heavily on distance from your verified address, so in towns far away your town page, reviews from local customers and local links do most of the work. Do not set up a fake office or virtual address to get a listing there, since Google can suspend listings that break its rules.")],
+ "body":"""
+<p>Most home service companies do not work in just one town. A plumber based in one suburb runs calls in six others. A roofer covers a whole county. Yet many contractors find they show up on Google near their shop and almost nowhere else. That gap is the most common local SEO for contractors problem we hear about, and it has a fix. It is not one trick. It is a few steady pieces that tell Google, and homeowners, that you really work in each town on your list.</p>
+<p>If you are new to how the map results work, start with our guide on <a href="/blog/rank-in-google-map-pack">how to rank in the Google map pack</a>. This post covers what to do when your work area is bigger than the map wants to show you.</p>
+
+<h2 id="why">Why is it harder to rank in towns farther from your shop?</h2>
+<p>Google says it ranks local results on relevance, distance and prominence. Distance is measured from the address you verified on your Google Business Profile. That means the map pack naturally favors you near your base and favors other companies near theirs. A homeowner 25 minutes away will usually see the businesses closest to them first, even if you do great work in their town every week.</p>
+<p>The regular search results below the map work a little differently. They lean more on your website: whether you have a page that clearly matches the service and the town, and whether other sites back that up. That is where a contractor who serves several towns can win, even in places the map will not reach.</p>
+
+<h2 id="pick">Which towns should you focus on first?</h2>
+<p>Trying to rank everywhere at once spreads your effort thin. Pick a short list:</p>
+<ul>
+<li><b>Where your best jobs already come from.</b> Look at your invoices or job software for the towns with the most revenue, not just the most calls.</li>
+<li><b>Where you want more work.</b> A newer, higher income area with lots of new builds may be worth more to you than an older town you already cover.</li>
+<li><b>Where you can get there fast.</b> For emergency trades like plumbing, HVAC and garage door repair, promising quick arrival in a town two hours away hurts you more than it helps.</li>
+</ul>
+<p>Start with two to five towns, then add more once those work.</p>
+
+<h2 id="profile">How should you set up your Google Business Profile service area?</h2>
+<p>If customers do not come to your shop, set your profile up as a service area business. You can hide your street address and list the areas you serve instead. Google lets you add up to 20 service areas, and towns, counties or ZIP codes all work.</p>
+<p>A few tips that keep it clean:</p>
+<ul>
+<li>List the towns you really serve, starting with your focus list. Do not stretch it to every town within 100 miles.</li>
+<li>Make sure the same towns appear on your website, so the profile and the site tell the same story.</li>
+<li>Keep your business name exactly as it is on your sign, trucks and paperwork. Adding town names or keywords to it breaks Google's rules.</li>
+<li>Use your profile posts and photo uploads to mention jobs in different towns, for example "New water heater installed in a home in Maple Grove this week."</li>
+</ul>
+<p>The service area list tells Google where you work. It does not guarantee you rank there.</p>
+
+<h2 id="pages">What does a town page need to actually rank?</h2>
+<p>We have covered why copying one page 20 times and swapping the town name does not work in our posts on <a href="/blog/how-many-pages-contractor-website">how many pages a contractor website needs</a> and <a href="/blog/plumbing-service-pages-that-rank">plumbing service pages that rank</a>. So what does a good town page look like? Build each one from things only you could write:</p>
+<ol>
+<li><b>A clear title and heading</b> with your main service and the town, such as "Roof Repair and Replacement in Lakeville."</li>
+<li><b>An opening that talks about the town.</b> The kinds of homes there, how old they tend to be, and the problems you see most often. A roofer might mention hail in one area, a plumber older galvanized pipes in another.</li>
+<li><b>Real jobs you did there.</b> Two or three short job write ups with photos: what the problem was, what you did and how long it took. Name the neighborhood if the homeowner agrees, never the street address.</li>
+<li><b>Reviews from customers in that town.</b> Pull in reviews that mention the town or came from jobs there.</li>
+<li><b>Practical details.</b> How quickly you can usually get there, whether you charge a trip fee and which nearby areas you also cover from this page.</li>
+<li><b>Links to your main service pages</b> and a clear button to call or book.</li>
+</ol>
+<p>A page like this takes an hour or two to write, which is exactly why competitors who copied a template cannot match it.</p>
+
+<h2 id="proof">How do reviews and job photos help you rank in each town?</h2>
+<p>Reviews are part of what Google calls prominence, and they help homeowners trust you. When a review mentions the town or the job ("fixed our furnace in Elk River the same day"), it also helps show that you work there. You cannot tell customers what to write, but you can ask customers in your focus towns for a review right after the job, when they are happiest.</p>
+<p>Our guide on <a href="/blog/get-more-google-reviews">getting more Google reviews</a> covers how to ask in a way that works. For the several towns problem, the one extra step is to make sure you are asking customers in every town, not just the ones near your shop.</p>
+<p>Job photos work the same way: upload them to your profile and the matching town page with a caption naming the service and area.</p>
+
+<h2 id="links">How do you build local SEO for contractors town by town?</h2>
+<p>Prominence also comes from other websites mentioning you. For each focus town, look for a few real, local mentions:</p>
+<ul>
+<li><b>The local chamber of commerce</b> or business association, if you join.</li>
+<li><b>Local sponsorships</b> such as a youth sports team, school fundraiser or community event, which often come with a link from their site.</li>
+<li><b>Local partners</b> such as a realtor or property manager who lists trusted contractors.</li>
+<li><b>Business directories</b> with your name, address and phone number matching your profile exactly.</li>
+</ul>
+<p>A handful of these in each town is worth more than hundreds of links from sites nobody visits. If you would rather not run this yourself, our <a href="/local-seo-for-contractors">local SEO for contractors</a> plan, Get Found, covers profile management, review requests, citations and monthly posts for $149 a month on top of the Launch plan.</p>
+
+<h2 id="avoid">What local SEO shortcuts should contractors avoid?</h2>
+<p>Some tactics promise fast results in far away towns and end up costing you:</p>
+<ul>
+<li><b>Fake offices or virtual addresses.</b> Setting up a profile at a mailbox or shared office in another town breaks Google's rules and can get the listing suspended, sometimes along with your real one.</li>
+<li><b>Keyword stuffed business names</b> like "Best Plumber Springfield Shelbyville." Google can remove them, and competitors report them.</li>
+<li><b>Hundreds of near identical town pages.</b> They rarely rank and they make the rest of your site look weaker.</li>
+<li><b>Paid or traded reviews.</b> They can be removed and put your whole profile at risk.</li>
+</ul>
+<p>If you truly have a second staffed location in another town, it can have its own profile. The test is simple: real staff, real signage and customers or crews working from it during your listed hours.</p>
+
+<h2 id="track">How do you track which towns are working?</h2>
+<p>Each month, check a few things:</p>
+<ol>
+<li><b>Calls and form leads by town.</b> Ask "what town are you in?" on your forms and when you answer the phone, then keep a simple tally.</li>
+<li><b>Visits to each town page</b> in your website analytics.</li>
+<li><b>Where you show up.</b> Search your main service plus each town name from a private browser window, or use a rank tracking tool that checks from different spots on the map.</li>
+<li><b>Reviews by town.</b> Note which focus towns are still short on reviews and ask there first.</li>
+</ol>
+<p>Visits but no calls means the page needs clearer proof or an easier way to book. Almost no visits means it needs more local mentions, reviews and photos.</p>
+<p>A website built around your real service area makes all of this easier. Our <a href="/home-service-website-design">contractor website design</a> includes service area content from the start. The Launch plan is $349 setup plus $99 a month, your site goes live 48 hours after you send the onboarding form, and you can <a href="/get-started">get started here</a>.</p>
+"""
+},
+{
  "slug":"hvac-maintenance-plan-website","date":"2026-12-16",
  "tag":"Website tips",
  "read":7,
