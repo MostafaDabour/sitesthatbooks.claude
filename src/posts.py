@@ -1,5 +1,87 @@
 POSTS = [
 {
+ "slug":"online-booking-jobber-website","date":"2026-12-21",
+ "tag":"Website tips",
+ "read":7,
+ "title":"Online Booking for Contractors and Your Jobber Website",
+ "h1":"Online booking for contractors: how it fits with your <em>Jobber website</em>",
+ "desc":"How online booking fits with your Jobber website or field service software: what to offer, where the button goes and how to stop lost requests.",
+ "answer":"Online booking works best for contractors when it sits on your own website and sends every request straight into the scheduling software you already use, whether that is Jobber or another tool. Let customers book the simple, fixed jobs and request estimates for the rest, keep the phone number just as easy to reach, and make sure someone answers every request fast.",
+ "toc":[("worth","Is online booking worth it for a home service business?"),("what","What should customers be able to book online?"),("request","Should you offer instant booking or a request form?"),("fit","How does online booking fit with your Jobber website?"),("where","Where should the booking button go on your site?"),("mistakes","What online booking mistakes lose contractors jobs?"),("check","How do you know your online booking is working?")],
+ "faqs":[("Will online booking replace phone calls for my business?","No. For most home service companies the phone stays the main way new customers reach you, especially for urgent jobs. Online booking adds a second door for people who would rather not call, such as homeowners searching at night or at work. Keep your tap to call button just as easy to find as the booking button."),
+  ("Can I use the booking form from my field service software on a separate website?","Often, yes. Many field service tools give you a link or a form you can add to any website, so requests still land in the system your office uses. Check your own software's help pages or support team for what your plan allows, then test it by sending a request yourself from your phone.")],
+ "body":"""
+<p>More homeowners now expect to request service the same way they order dinner: a few taps on their phone, no phone tag. If you already run your schedule in field service software, you may have a booking or request form sitting unused, plus a Jobber website or another built-in site that came with it. The question is how online booking should fit with all of that so requests turn into jobs instead of getting lost. This guide covers what to let customers book, where the button goes and how to connect it to the tools you already use.</p>
+<p>If you are still deciding whether you need a separate site at all, start with our post on <a href="/blog/jobber-website-vs-separate-website">whether you need a separate website if you use Jobber</a>. This post assumes you have a website and want booking to work well on it.</p>
+
+<h2 id="worth">Is online booking worth it for a home service business?</h2>
+<p>For most contractors, yes, as long as it is set up as an extra way in and not a replacement for the phone. Online booking helps in a few clear situations:</p>
+<ul>
+<li><b>After hours.</b> A homeowner notices a dripping water heater at 10 p.m. They may not call, but they will fill a short form so you have the job first thing.</li>
+<li><b>At work.</b> Plenty of people cannot make a phone call from their desk but can send a request in a minute.</li>
+<li><b>Simple, repeat jobs.</b> Lawn mowing, house cleaning, gutter cleaning, pest control visits and HVAC tune ups are easy to book without a conversation.</li>
+<li><b>Busy offices.</b> If your phone already rings more than you can answer, a form catches the people who would otherwise hang up and try the next company.</li>
+</ul>
+<p>It helps less for big, custom jobs like a full roof replacement or a remodel. Those customers still want to talk to someone before they commit. For them, online booking should mean booking an estimate visit, not the job itself.</p>
+
+<h2 id="what">What should customers be able to book online?</h2>
+<p>Sort your services into three groups before you set anything up:</p>
+<ol>
+<li><b>Fixed jobs with a known time.</b> A furnace tune up, a standard cleaning, a recurring lawn visit or a pest control treatment. These are good fits for picking a time slot.</li>
+<li><b>Jobs that need a look first.</b> A leaking roof, a panel upgrade, a sewer line problem or a new patio. Let customers book an estimate or a diagnostic visit, and ask a couple of short questions so your tech shows up prepared.</li>
+<li><b>Emergencies.</b> A burst pipe, no heat in January, a garage door stuck open. Do not push these people into a form. Send them to the phone with a big tap to call button and a clear line like "Emergency? Call now."</li>
+</ol>
+<p>Keep the form short. Name, phone, address or ZIP code, the service and a notes box is usually enough. Every extra field is one more reason to quit halfway.</p>
+
+<h2 id="request">Should you offer instant booking or a request form?</h2>
+<p>There are two common ways to take bookings online:</p>
+<ul>
+<li><b>Instant booking.</b> The customer picks an open time and it goes straight on your calendar. This works when the job length is predictable and your calendar is kept up to date.</li>
+<li><b>A request form.</b> The customer asks for service and suggests times, then your office confirms. This works better when job length varies, when you cover a wide area and need to route trucks, or when you want to check the job is a good fit first.</li>
+</ul>
+<p>Many home service companies start with a request form because it keeps them in control of the schedule. If you go that way, say clearly on the page what happens next, for example "We will call or text you to confirm a time." The promise only works if you keep it, so set a response time your team can actually hit.</p>
+
+<h2 id="fit">How does online booking fit with your Jobber website?</h2>
+<p>Whether you use a Jobber website, a site built into other field service software or a separate website on your own domain, the goal is the same: every request should land in one place where your office already works. The cleanest setup for most owners looks like this:</p>
+<ul>
+<li><b>Your main website brings in the customer.</b> Service pages, town pages, reviews and photos do the work of getting found and earning trust.</li>
+<li><b>The booking or request form feeds your software.</b> If your software has an online request form, client hub or booking link, your website can link to it or embed it, so requests show up next to the rest of your jobs.</li>
+<li><b>One source of truth for the schedule.</b> Avoid a setup where some bookings land in an email inbox, some in a website plugin and some in your software. That is how double bookings and forgotten requests happen.</li>
+</ul>
+<p>What each software tool offers for booking, and on which plans, changes over time, so check the current details with your provider. We keep our comparisons on reviewed pages rather than in blog posts. If you are weighing a built-in site against a separate one, read our <a href="/compare/sitesthatbook-vs-jobber-website">Jobber website comparison</a>.</p>
+
+<h2 id="where">Where should the booking button go on your site?</h2>
+<p>A booking button nobody sees does not book anything. Put it where people decide:</p>
+<ul>
+<li><b>At the top of every page,</b> next to your phone number, so it is there on the first screen of a phone.</li>
+<li><b>On each service page,</b> worded for that service, such as "Book a tune up" or "Request a roof inspection," not just "Submit."</li>
+<li><b>Near your reviews and photos,</b> since that is where people feel ready to act.</li>
+<li><b>In a sticky bar on mobile,</b> with call and book side by side.</li>
+</ul>
+<p>Most of your visitors are on phones, so test the whole flow on your own phone. If the form takes more than a minute or needs zooming and pinching, fix that first. Our guide to <a href="/home-service-website-design">contractor website design</a> covers how the rest of the page should support that button.</p>
+
+<h2 id="mistakes">What online booking mistakes lose contractors jobs?</h2>
+<ol>
+<li><b>Slow replies.</b> A homeowner who books online often contacts more than one company. If you reply the next afternoon, someone else may already have the job.</li>
+<li><b>Hiding the phone number.</b> Some sites push the form so hard that the number disappears. Keep both easy to find.</li>
+<li><b>Offering slots you cannot keep.</b> If your calendar is not kept current, instant booking creates awkward cancel calls. Use a request form until it is.</li>
+<li><b>Requests going to an inbox nobody checks.</b> Send a copy to a phone that someone carries, not just an old office email.</li>
+<li><b>No confirmation.</b> Show a thank you message after the form and send a text or email so the customer knows it worked.</li>
+<li><b>Too many questions.</b> Ask for photos or details later, by text, once you have their contact info.</li>
+</ol>
+<p>If missed calls and slow follow up are a bigger problem than the form itself, our post on <a href="/blog/missed-calls-costing-jobs">how missed calls cost you jobs</a> covers the fixes.</p>
+
+<h2 id="check">How do you know your online booking is working?</h2>
+<p>Check a few simple things each month:</p>
+<ul>
+<li>How many requests came in through the website, and how many became booked jobs.</li>
+<li>How long it took your team to reply on average.</li>
+<li>Which pages the requests came from, so you know which services and towns are pulling their weight.</li>
+<li>Whether any requests got lost between the website and your software. Send a test booking yourself every few months to make sure.</li>
+</ul>
+<p>If you want a website that handles this for you, that is what we do. We write and build a 5-page site for your trade with click to call, click to text and a lead or booking form, and it can link to the scheduling tool you already use. The Launch plan is $349 setup and $99 a month, no contracts, and your site goes live 48 hours after you fill the onboarding form. If you also want instant lead follow up and missed call text back, the Get Booked plan adds a CRM and a managed Google Ads campaign for $747 a month in total, plus your ad spend. See all the details on our <a href="{PRICING}">pricing page</a>, or <a href="{GET}">fill the onboarding form</a> to get started.</p>
+"""},
+{
  "slug":"local-seo-contractors-several-towns","date":"2026-12-18",
  "tag":"Local SEO",
  "read":7,
