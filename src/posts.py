@@ -1,5 +1,93 @@
 POSTS = [
 {
+ "slug":"electrician-website-ev-charger-panel-upgrade","date":"2026-12-23",
+ "tag":"Website tips",
+ "read":7,
+ "title":"Electrician Website Design for EV Charger and Panel Leads",
+ "h1":"<em>Electrician website design</em> for EV charger and panel upgrade leads",
+ "desc":"Electrician website design that wins EV charger and panel upgrade leads: what each page needs, what to ask in the form and how to sort leads fast.",
+ "answer":"To win EV charger and panel upgrade leads, give each job its own page that answers the homeowner's real questions: will my panel handle it, do I need a permit, how long does it take and what affects the price. Pair that with photos of your own installs, a short estimate form that asks for a panel photo, and a phone number that is always one tap away.",
+ "toc":[("why","Why do EV charger and panel upgrade jobs need their own pages?"),("questions","What questions are homeowners asking before they call?"),("ev","What should an EV charger installation page include?"),("panel","What should a panel upgrade page include?"),("form","How should your estimate form sort these leads?"),("design","Which electrician website design details build trust for big jobs?"),("start","Where should you start this week?")],
+ "faqs":[("Should I post prices for EV charger installs and panel upgrades?","You do not have to. Many electricians prefer to explain what drives the price, such as panel capacity, the distance from the panel to the garage, whether a service upgrade is needed and permit costs in your area, and then offer a free estimate. If you do share numbers, frame them as a common range and say clearly that the final price depends on an inspection."),
+  ("Do I need to mention rebates and incentives on my site?","It can help, because many homeowners ask about them. Keep it general and accurate: say that utilities and governments sometimes offer incentives for chargers or electrical upgrades, link to your local utility's program page if one exists, and tell customers you can help them check what applies. Avoid promising a specific amount, since programs change often.")],
+ "body":"""
+<p>EV charger installs and panel upgrades are some of the best jobs an electrical contractor can book. They are planned, they are worth more than a quick repair, and one often leads to the other. Yet many electrician websites mention them in a single bullet point and move on. Good electrician website design treats these jobs as their own lead sources, with pages that answer what homeowners are worried about before they pick up the phone. This guide walks through what those pages need and how to turn visitors into booked estimates.</p>
+<p>If you want the full checklist for your whole site, read our post on <a href="/blog/electrician-website-must-haves">electrician website must haves</a> first. This post goes deep on two jobs only.</p>
+
+<h2 id="why">Why do EV charger and panel upgrade jobs need their own pages?</h2>
+<p>Homeowners search for these jobs by name. Someone who just bought an electric car types "EV charger installation" plus their town. Someone whose breakers keep tripping, or who is adding a hot tub or a heat pump, searches "panel upgrade" or "200 amp service upgrade." A general services page rarely matches those searches as well as a page built for the job.</p>
+<p>A dedicated page also does a better selling job. These are bigger decisions than replacing an outlet, so the homeowner wants to feel you understand the work before they invite you into their home. A page with real detail, your own photos and clear next steps does that. A one line mention does not.</p>
+<p>Finally, the two jobs feed each other. Plenty of EV charger installs turn out to need more panel capacity. When your EV page links to your panel page and explains why, the homeowner learns about the bigger job from you instead of being surprised by it at the estimate.</p>
+
+<h2 id="questions">What questions are homeowners asking before they call?</h2>
+<p>Before you write a word, list the questions you hear on the phone. For most electricians they sound like this:</p>
+<ul>
+<li>Can my current panel handle a Level 2 charger, or will I need an upgrade?</li>
+<li>Where can the charger go: garage, driveway or outside wall?</li>
+<li>Do I need a permit and an inspection?</li>
+<li>How long will the power be off?</li>
+<li>Should I buy the charger myself or let you supply it?</li>
+<li>What makes one quote higher than another?</li>
+<li>Are there rebates or incentives I should know about?</li>
+</ul>
+<p>Every one of those questions is a heading or a paragraph waiting to be written. Answering them in plain words is what makes the page rank for longer searches and what makes the reader trust you enough to call.</p>
+
+<h2 id="ev">What should an EV charger installation page include?</h2>
+<p>Keep the page focused on the homeowner's situation, not the technology. A strong EV charger page usually has:</p>
+<ol>
+<li><b>A clear first screen.</b> "EV charger installation in [your town]" as the heading, a short line about who you are, your phone number and a button to request an estimate.</li>
+<li><b>What the job involves.</b> A short walk through: a quick look at your panel and the spot where the charger will go, running the circuit, mounting and testing, and the permit and inspection where your area requires them.</li>
+<li><b>The panel question.</b> Explain in two or three sentences that some homes have enough spare capacity and some need a panel or service upgrade first, and that you check this during the estimate. Link to your panel upgrade page here.</li>
+<li><b>Charger brands.</b> Say whether you install chargers customers already bought, which ones you are comfortable with, or whether you supply one. Homeowners ask this constantly.</li>
+<li><b>What affects the price.</b> Distance from the panel to the charger, wall or trenching work, panel capacity and permit fees. You do not need to post a number to be helpful.</li>
+<li><b>Photos of your installs.</b> A neat charger on a garage wall and a clean panel tell a homeowner more than any paragraph.</li>
+<li><b>Two or three short FAQs</b> and a repeat of the estimate button at the bottom.</li>
+</ol>
+
+<h2 id="panel">What should a panel upgrade page include?</h2>
+<p>Panel upgrades are less exciting to a homeowner than a new car charger, so the page has to explain why the job matters. Cover:</p>
+<ul>
+<li><b>Signs they may need an upgrade.</b> Breakers that trip often, an older or outdated panel, flickering lights, no room for new circuits, or plans to add an EV charger, a heat pump, a hot tub or an addition.</li>
+<li><b>What the job looks like on the day.</b> How long the power is usually off, whether the utility needs to be involved and what the homeowner should do to get ready.</li>
+<li><b>Permits and inspection.</b> Say that you pull the permit and handle the inspection where required. This is a big trust point, since homeowners worry about unpermitted work when they sell.</li>
+<li><b>Safety without scare tactics.</b> Calmly explain why an overloaded or damaged panel is worth fixing. Skip the fear headlines; they read like a sales pitch.</li>
+<li><b>Before and after photos.</b> An old cluttered panel next to your finished work is one of the most convincing images an electrician can show.</li>
+</ul>
+<p>Link back to your EV charger page and to any related services like generators or whole home surge protection, so a visitor can see the full picture.</p>
+
+<h2 id="form">How should your estimate form sort these leads?</h2>
+<p>Bigger jobs justify a slightly smarter form, but it should still take under a minute. Ask for:</p>
+<ul>
+<li>Name, phone and address or ZIP code.</li>
+<li>The job type, from a short list such as EV charger, panel upgrade, generator, repair or other.</li>
+<li>For EV chargers, whether they already have the charger and where they want it.</li>
+<li>An optional photo of their electrical panel with the door open.</li>
+</ul>
+<p>That panel photo is the secret weapon. It lets you see the panel's age and size and spot an obvious upgrade before you drive out, so your first call back is more useful and your estimate visit is better prepared. Make it optional so nobody quits the form over it, and follow up by text if they skip it.</p>
+<p>Then reply fast. A homeowner shopping for a charger install often contacts more than one electrician. Our post on <a href="/blog/missed-calls-costing-jobs">how missed calls cost you jobs</a> covers simple ways to make sure nobody waits.</p>
+
+<h2 id="design">Which electrician website design details build trust for big jobs?</h2>
+<p>A few details matter more on high value pages than anywhere else on your site:</p>
+<ul>
+<li><b>Your license number</b> shown near the top, plus insurance if you carry it.</li>
+<li><b>Real reviews</b> that mention these jobs, placed right next to the estimate button. Ask happy EV and panel customers to name the job in their review.</li>
+<li><b>Your own photos,</b> never stock images of a stranger's garage.</li>
+<li><b>A tap to call button</b> that stays visible on phones, since many people still prefer to ask a quick question first.</li>
+<li><b>Your service area</b> named clearly, so people in nearby towns know you cover them. Our guide to <a href="/local-seo-for-contractors">local SEO for contractors</a> explains how to show up in each town you serve.</li>
+</ul>
+<p>For a full picture of how these pages fit into the rest of the site, see our page on <a href="/electrician-websites">electrician website design</a>.</p>
+
+<h2 id="start">Where should you start this week?</h2>
+<ol>
+<li>Write down the questions you hear most about EV chargers and panels.</li>
+<li>Pull five to ten of your best install photos off your phone.</li>
+<li>Build or rewrite one page, starting with whichever job you want more of.</li>
+<li>Add the job type dropdown and optional panel photo to your form.</li>
+<li>Ask your last few EV and panel customers for a Google review that names the job.</li>
+</ol>
+<p>If you would rather have this done for you, that is what we do. We write and build a 5-page website for your electrical business with your services, photos, license and service area, plus click to call, click to text and a lead form. The Launch plan is $349 setup and $99 a month with no contracts, and your site goes live 48 hours after you fill the onboarding form. Get Found adds local SEO for $248 a month in total, and Get Booked adds a CRM, missed call text back and a managed Google Ads campaign for $747 a month in total, plus your ad spend. See the details on our <a href="{PRICING}">pricing page</a>, or <a href="{GET}">fill the onboarding form</a> to get started.</p>
+"""},
+{
  "slug":"online-booking-jobber-website","date":"2026-12-21",
  "tag":"Website tips",
  "read":7,

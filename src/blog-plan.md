@@ -58,14 +58,24 @@ When fewer than 5 unchecked topics remain, the agent adds 10 new ones at the bot
 - [x] HVAC Website Design That Sells Maintenance Plans (hvac-maintenance-plan-website) 2026-12-16
 - [x] Local SEO for Contractors Who Serve Several Towns (local-seo-contractors-several-towns) 2026-12-18
 - [x] Online Booking for Contractors and Your Jobber Website (online-booking-jobber-website) 2026-12-21
+- [x] Electrician Website Design for EV Charger and Panel Leads (electrician-website-ev-charger-panel-upgrade) 2026-12-23
 
 ## Up next
 <!-- Topics below the line were picked from OpenSEO keyword research (US, 2026-11-28): low difficulty (KD 0 to 3) with real search volume, plus Search Console queries already showing impressions. Write these first, in order. -->
-- [ ] Electrician Website Design for EV Charger and Panel Upgrade Leads | K5 | target: electrician website design | link: /electrician-websites
 - [ ] Lawn Care Website Design That Wins Recurring Customers | K6 | target: landscaping website design | link: /landscaping-websites
 - [ ] What to Prepare Before Your Done for You Website Build | K7 | target: done for you website for contractors | link: /pricing
 - [ ] Roofing Website Design for Insurance Claim Jobs | K3 | target: roofing website design | link: /roofing-websites
 - [ ] Pest Control Website Design: What Homeowners Look For | K4 | target: contractor website design | link: /pest-control-websites
+- [ ] Plumbing Website Design for Water Heater Replacement Jobs | K1 | target: plumbing website design | link: /plumber-websites
+- [ ] Contractor Website Cost: Questions to Ask Before You Sign | K9 | target: contractor website cost | link: /pricing
+- [ ] HVAC Website Design for Heat Pump Installation Leads | K2 | target: hvac website design | link: /hvac-websites
+- [ ] Local SEO for Contractors Without a Storefront | K10 | target: local seo for contractors | link: /local-seo-for-contractors
+- [ ] Roofing Website Design: How to Present Financing Options | K3 | target: roofing website design | link: /roofing-websites
+- [ ] Housecall Pro Website or Your Own Site: What Homeowners See | K8 | target: housecall pro website | link: /compare/sitesthatbook-vs-housecall-pro-website
+- [ ] Electrician Website Design for Generator Installation Leads | K5 | target: electrician website design | link: /electrician-websites
+- [ ] Done for You Website for Contractors: What Happens After Launch | K7 | target: done for you website for contractors | link: /pricing
+- [ ] Landscaping Website Design for Snow Removal and Winter Work | K6 | target: landscaping website design | link: /landscaping-websites
+- [ ] Garage Door Website Design That Gets Emergency Repair Calls | K4 | target: contractor website design | link: /garage-door-websites
 
 ## Writing rules (every post)
 - US English, plain and practical, written for the business owner, not marketers.
