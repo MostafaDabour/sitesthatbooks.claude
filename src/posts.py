@@ -1,5 +1,90 @@
 POSTS = [
 {
+ "slug":"lawn-care-website-design","date":"2026-12-25",
+ "tag":"Website tips",
+ "read":7,
+ "title":"Lawn Care Website Design That Wins Recurring Customers",
+ "h1":"Lawn care and <em>landscaping website design</em> that wins recurring customers",
+ "desc":"Landscaping website design for lawn care companies: how to turn visitors into weekly mowing and season plan customers who stay year after year.",
+ "answer":"A lawn care website wins recurring customers when it sells the season, not the single visit. Explain what weekly service or a yearly program includes, show the towns and days you cover, make signing up take under a minute, and tell people exactly what happens after they hit submit. Reliability is what lawn customers buy, so every page should prove you show up.",
+ "toc":[("different","Why is lawn care website design different from other landscaping sites?"),("plans","How should you present weekly service and season plans?"),("area","How do you show your service area and route days?"),("signup","What should a lawn care sign up form ask?"),("trust","How does landscaping website design prove you are reliable?"),("keep","How can your website help you keep customers every year?"),("start","Where should a lawn care company start?")],
+ "faqs":[("Should a lawn care website show prices?","Many lawn care companies do well with a starting price or a common range for a typical lot, followed by a note that the final price depends on lawn size and conditions. Others prefer a quick quote form. Either works, as long as the visitor understands what affects the price and how fast they will hear back. Avoid exact prices you cannot honor for every yard."),
+  ("Do I need a separate website for lawn care if I also do landscaping projects?","Usually not. One site with a clear lawn care section and a separate path for design and build work is easier to manage and builds more authority on Google. Give lawn care its own pages, such as mowing, fertilization and aeration, so homeowners looking for weekly service land in the right place.")],
+ "body":"""
+<p>Lawn care is a repeat business. One weekly mowing customer is worth a whole season of visits, and a customer who renews next spring is worth even more. Yet many lawn care websites are built like a one time job is the goal: a list of services, a phone number and a contact form that says "get a quote." Good lawn care website design, which is a branch of <a href="/landscaping-websites">landscaping website design</a>, works differently. It sells the season, makes signing up easy and shows homeowners that you will actually show up every week. This guide covers how to build a site that turns visitors into customers who stay.</p>
+<p>If your goal is patios, walls and outdoor living jobs, read our post on <a href="/blog/landscaping-website-design-ideas">landscaping website design ideas for bigger projects</a> instead. This post is only about recurring lawn work.</p>
+
+<h2 id="different">Why is lawn care website design different from other landscaping sites?</h2>
+<p>A homeowner hiring a lawn care company is not buying one job. They are choosing who will be in their yard every week for months. That changes what they look for on your website.</p>
+<ul>
+<li><b>They worry about reliability more than price.</b> The most common complaint about lawn services is crews that skip weeks or stop answering. Your site has to calm that worry.</li>
+<li><b>They want to know the routine.</b> Which day you come, how often, what happens when it rains and what is included each visit.</li>
+<li><b>They want sign up to be easy.</b> Weekly mowing is not a big decision. If the form feels like a project estimate, many people will leave and try the next company.</li>
+</ul>
+<p>A lawn care buyer wants a simple, dependable service. Build the lawn care side of your site for that buyer.</p>
+
+<h2 id="plans">How should you present weekly service and season plans?</h2>
+<p>Most lawn care sites list services one by one: mowing, edging, fertilizing, aeration. That is accurate, but it does not help a homeowner picture a season with you. Package the work into plans instead.</p>
+<ol>
+<li><b>Weekly or every other week mowing.</b> Say what each visit includes: mowing, trimming, edging and blowing off hard surfaces. List what costs extra, such as bagging clippings or leaf removal.</li>
+<li><b>A yearly lawn program.</b> If you offer fertilization, weed control, aeration or overseeding, lay out the season as a simple timeline: early spring, late spring, summer, fall. Homeowners understand a calendar much faster than a list of product names.</li>
+<li><b>Add ons.</b> Spring and fall cleanup, shrub trimming and mulch can sit under each plan as extras, so customers see what else you can handle.</li>
+</ol>
+<p>Give each plan a short name, three to five bullet points of what is included and a single button to sign up or request a price. If you publish prices, frame them as a starting point for a typical lawn and explain what changes the number, such as lot size, slopes, gates and how overgrown the yard is at the start.</p>
+<p>It also helps to answer the season questions up front: when the mowing season usually starts and ends in your area, how you handle rain delays and whether customers are expected to stay on for the full season or can cancel any time.</p>
+
+<h2 id="area">How do you show your service area and route days?</h2>
+<p>Lawn care companies make money on tight routes. A yard on your Tuesday street is worth more to you than one twenty minutes out of the way. Your website can help you fill those routes.</p>
+<ul>
+<li><b>List the towns and neighborhoods you cover</b> on your lawn care page and in your footer. Use the names locals use, not just the county.</li>
+<li><b>Add a simple service area map</b> or a ZIP code checker on the sign up form, so people outside your area know right away.</li>
+<li><b>Mention route density as a benefit.</b> A line like "Already mowing on your street? Ask about our neighbor rate" can turn one customer into three, if that fits how you price.</li>
+</ul>
+<p>Naming your towns clearly also helps you show up in local searches. Our guide to <a href="/local-seo-for-contractors">local SEO for contractors</a> covers how service area pages and your Google listing work together.</p>
+
+<h2 id="signup">What should a lawn care sign up form ask?</h2>
+<p>For recurring lawn work, the form should feel like signing up, not like requesting a bid. Keep it short and ask only what you need to price the yard and plan the route:</p>
+<ul>
+<li>Name, phone, email and the service address.</li>
+<li>Which plan they want, from a short list such as weekly mowing, every other week, lawn program or not sure.</li>
+<li>Rough yard size, with simple choices like small, medium, large or a corner lot.</li>
+<li>Anything you should know, such as a locked gate, a dog in the yard or a preferred day.</li>
+</ul>
+<p>Many lawn care owners measure the property from satellite images before calling back, so the address is often all you need to give a price. Say that on the page. "Send your address and we will text you a price within one business day" is a clear promise that gets people to fill in the form.</p>
+<p>Then keep the promise. Speed matters even for mowing. A homeowner who contacts three companies in April usually goes with the first one that replies with a price and a start date. If calls go to voicemail during the season, our post on <a href="/blog/missed-calls-costing-jobs">how missed calls cost you jobs</a> covers simple fixes.</p>
+
+<h2 id="trust">How does landscaping website design prove you are reliable?</h2>
+<p>Reliability is hard to prove with words alone, so let the design and details do it:</p>
+<ul>
+<li><b>Real photos of your crew and trucks.</b> Branded equipment parked at a neat lawn tells homeowners you are an established business, not a guy with a mower who may disappear in July.</li>
+<li><b>Reviews that mention consistency.</b> Ask long term customers to say how long they have used you and whether you show up on schedule. Put those reviews next to the sign up button.</li>
+<li><b>How you communicate.</b> If you text before each visit or send a note when rain pushes the schedule, say so. That single line answers the biggest fear lawn customers have.</li>
+<li><b>Insurance and basic business details.</b> Your business name, phone number and service area should match your Google listing everywhere on the site.</li>
+<li><b>A fast mobile site.</b> Most homeowners look you up on their phone, often while standing in their own overgrown yard. Tap to call and the sign up button should be visible without scrolling.</li>
+</ul>
+
+<h2 id="keep">How can your website help you keep customers every year?</h2>
+<p>Winning a lawn customer is half the job. Keeping them for the next season is where the real profit is, and your website can help with that too.</p>
+<ul>
+<li><b>An early sign up page for next season.</b> Put it up in late winter so past customers and new ones can reserve a spot before spring. Link it from your home page when the time comes.</li>
+<li><b>A simple customer page.</b> A short page with how to reach you, how billing works, how to pause service and what to expect each season saves you calls and makes you look organized.</li>
+<li><b>Seasonal add on pages.</b> Fall cleanup, aeration and overseeding pages give existing customers a reason to book more, and you can link to them from your end of season emails or texts.</li>
+<li><b>A clear cancel or pause policy.</b> It sounds backwards, but saying plainly that customers can pause or cancel makes new customers more comfortable signing up in the first place.</li>
+</ul>
+
+<h2 id="start">Where should a lawn care company start?</h2>
+<p>If you only have time for a few changes before spring, do these in order:</p>
+<ol>
+<li>Turn your service list into two or three clear plans with what each visit includes.</li>
+<li>Shorten your form to a true sign up form and promise a reply time you can keep.</li>
+<li>List your towns and add a line about how you communicate before visits and on rain days.</li>
+<li>Add crew photos and two or three reviews that talk about reliability.</li>
+<li>Put up an early sign up page for next season.</li>
+</ol>
+<p>If you would rather have it done for you, SitesThatBook builds lawn care and landscaping websites with the copy, photos, sign up form and local SEO setup included. The Launch plan is $349 setup plus $99 a month, and your site goes live 48 hours after you fill in the onboarding form. See our <a href="/landscaping-websites">landscaping website design</a> page for examples, check <a href="/pricing">pricing</a>, or <a href="{GET}">get started</a> today.</p>
+"""
+},
+{
  "slug":"electrician-website-ev-charger-panel-upgrade","date":"2026-12-23",
  "tag":"Website tips",
  "read":7,

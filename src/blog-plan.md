@@ -59,10 +59,10 @@ When fewer than 5 unchecked topics remain, the agent adds 10 new ones at the bot
 - [x] Local SEO for Contractors Who Serve Several Towns (local-seo-contractors-several-towns) 2026-12-18
 - [x] Online Booking for Contractors and Your Jobber Website (online-booking-jobber-website) 2026-12-21
 - [x] Electrician Website Design for EV Charger and Panel Leads (electrician-website-ev-charger-panel-upgrade) 2026-12-23
+- [x] Lawn Care Website Design That Wins Recurring Customers (lawn-care-website-design) 2026-12-25
 
 ## Up next
 <!-- Topics below the line were picked from OpenSEO keyword research (US, 2026-11-28): low difficulty (KD 0 to 3) with real search volume, plus Search Console queries already showing impressions. Write these first, in order. -->
-- [ ] Lawn Care Website Design That Wins Recurring Customers | K6 | target: landscaping website design | link: /landscaping-websites
 - [ ] What to Prepare Before Your Done for You Website Build | K7 | target: done for you website for contractors | link: /pricing
 - [ ] Roofing Website Design for Insurance Claim Jobs | K3 | target: roofing website design | link: /roofing-websites
 - [ ] Pest Control Website Design: What Homeowners Look For | K4 | target: contractor website design | link: /pest-control-websites
