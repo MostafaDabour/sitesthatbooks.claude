@@ -1,5 +1,97 @@
 POSTS = [
 {
+ "slug":"prepare-for-done-for-you-website","date":"2026-12-28",
+ "tag":"Website tips",
+ "read":7,
+ "title":"What to Prepare Before Your Done for You Website Build",
+ "h1":"What to prepare before your <em>done for you website for contractors</em> build",
+ "desc":"Getting a done for you website for contractors? Gather these details, photos and logins first so your site launches on time and brings in calls.",
+ "answer":"Before a done for you website build, gather five things: your business basics (name, phone, hours, license), the services you want more of, the towns you serve, any real job photos and your logo, and access to your domain and Google Business Profile. None of it has to be perfect. Clear raw material is what lets a team write a site that sounds like your company and goes live on schedule.",
+ "toc":[("why","Why does prep matter for a done for you website for contractors?"),("basics","Which business basics should you have ready?"),("services","How do you decide which services to feature?"),("area","How should you list your service area?"),("photos","What photos and logo files should you gather?"),("proof","What proof and trust details should you collect?"),("access","Which logins and accounts will the team need?"),("launch","How should you get ready for the launch call?")],
+ "faqs":[("How long does it take to prepare for a done for you website build?","For most home service owners, the basics take less time than a single service call. Your name, phone, trade, services and towns are things you already know. Photos and logins can take a little longer if you have to dig for them, but you can send those after the first form. A good provider will tell you what can wait and what they need before they start building."),
+  ("What if I do not have a domain name yet?","That is common for new businesses. Write down two or three names you would like, ideally short and including your business name or trade, and the team can help you check what is available. Whatever you pick, make sure the domain is registered in your name or your company's name, so you keep it no matter who builds or hosts the site.")],
+ "body":"""
+<p>You decided to hand your website to a team instead of building it yourself. Good call for most busy owners. But a <a href="/pricing">done for you website for contractors</a> still needs one thing only you can supply: accurate information about your business. The team writes the words and builds the pages, but they cannot guess which jobs you want more of, which towns you drive to or what your license number is. This guide is a simple checklist of what to gather before the build starts, so your site launches on time and sounds like your company, not a generic template.</p>
+<p>If you are still deciding whether this kind of service is worth it at all, start with our post on <a href="/blog/done-for-you-website-for-contractors">whether a done for you website is worth it</a>. This post assumes you have made that choice and want the build to go smoothly.</p>
+
+<h2 id="why">Why does prep matter for a done for you website for contractors?</h2>
+<p>A done for you site is only as good as the raw material behind it. When the details are vague, the copy comes out vague too: "quality service at fair prices" instead of "same day water heater replacement in Springfield and Chatham." Homeowners skim past the first version, and Google has a harder time knowing where you work.</p>
+<p>Good prep helps in three ways:</p>
+<ul>
+<li><b>The copy sounds like you.</b> Specific services, towns and selling points turn into specific headlines.</li>
+<li><b>Fewer rounds of changes.</b> Corrections after launch take time. Getting details right up front saves you both.</li>
+<li><b>The launch date holds.</b> Fast builds depend on not waiting a week for a phone number or a domain login.</li>
+</ul>
+<p>The good news is that you do not need everything. Most of what follows is information you already carry in your head.</p>
+
+<h2 id="basics">Which business basics should you have ready?</h2>
+<p>Start with the facts that appear on every page. Write them down exactly the way you want them shown:</p>
+<ol>
+<li><b>Business name.</b> Use the same spelling and wording everywhere. If your Google Business Profile says "Smith Plumbing and Drain LLC," decide whether the site should say the same thing.</li>
+<li><b>Phone number.</b> The one that actually gets answered. If you use a separate tracking or office line, say which number goes on the site.</li>
+<li><b>Email address</b> where form requests should land, and whether anyone else should get a copy.</li>
+<li><b>Address.</b> If you work from home and do not want your street shown, say so. Many service businesses list only their service area.</li>
+<li><b>Hours,</b> including whether you take emergency or after hours calls.</li>
+<li><b>License and insurance details,</b> if your trade and state require them. A license number on the site is a quiet trust signal.</li>
+</ol>
+<p>Keep your name, address and phone consistent with your Google Business Profile. Matching details help Google connect your site and your profile, which supports <a href="/local-seo-for-contractors">local SEO for contractors</a>.</p>
+
+<h2 id="services">How do you decide which services to feature?</h2>
+<p>This is the part owners rush, and it matters most. Do not just list everything you have ever done. Think about where your profit and your schedule actually are.</p>
+<ul>
+<li><b>Your top three to five services.</b> The jobs you want more of. A plumber might pick water heaters, drain cleaning and repiping. A roofer might pick replacements and storm repairs.</li>
+<li><b>Jobs you do but do not want to promote.</b> These can sit in a short list instead of getting their own spotlight.</li>
+<li><b>Jobs you do not do at all.</b> Saying so saves you calls you would turn down anyway.</li>
+<li><b>Anything that sets you apart.</b> Same day service, free estimates, financing through a partner, a warranty on your work, family owned since a certain year. Only include what is true and what you are happy to stand behind.</li>
+</ul>
+<p>A sentence or two in your own words for each main service helps a lot. Something like "most of our water heater jobs are same day swaps, and we haul the old tank away" gives the writer far more to work with than "water heaters."</p>
+
+<h2 id="area">How should you list your service area?</h2>
+<p>List the towns, cities and neighborhoods you actually want to drive to, starting with your core area. Use the names locals use. If there are towns you cover but only for bigger jobs, note that too.</p>
+<p>Be honest about distance. Listing every town in a fifty mile radius brings calls from places you will end up turning down, and it can water down how clearly your site matches your real market. A focused list of the places you work most is usually a stronger start. You can always add more towns later as you grow.</p>
+
+<h2 id="photos">What photos and logo files should you gather?</h2>
+<p>Real photos beat stock images for trust, and phone photos are fine. Go through your camera roll and pick:</p>
+<ul>
+<li><b>Finished jobs</b> that show your best work, in good light.</li>
+<li><b>Before and after pairs,</b> especially for roofing, painting, pressure washing and landscaping.</li>
+<li><b>Your truck or van</b> with your name on it, if it is lettered.</li>
+<li><b>You and your crew,</b> in uniform if you have one. People like to see who is coming to their home.</li>
+</ul>
+<p>Skip blurry shots, photos showing customer faces or house numbers without permission, and anything with a messy job site in the background. Five to fifteen good photos is plenty to start.</p>
+<p>For your logo, send the highest quality file you have. A version on a white or transparent background works best. If all you have is a photo of your truck door, send it anyway and say so. No logo at all is fine too; a clean text logo can carry you until you are ready for a designed one.</p>
+
+<h2 id="proof">What proof and trust details should you collect?</h2>
+<p>Homeowners want to know you are real and reliable before they call. Gather what you can honestly show:</p>
+<ul>
+<li><b>A link to your Google reviews,</b> so real customer words can be featured. Never supply made up reviews or ask anyone to write them.</li>
+<li><b>Years in business</b> and how long you have worked in the trade.</li>
+<li><b>Certifications or manufacturer training</b> you actually hold.</li>
+<li><b>Guarantees or warranties</b> you offer, written exactly as you honor them.</li>
+</ul>
+<p>If you are new and have few reviews, that is fine. Leave it out rather than stretch the truth. Our guide on <a href="/blog/get-more-google-reviews">getting more Google reviews</a> can help you build that proof after launch.</p>
+
+<h2 id="access">Which logins and accounts will the team need?</h2>
+<p>Missing logins are one of the most common reasons a launch slips. Sort these out early:</p>
+<ol>
+<li><b>Your domain.</b> Find out where it is registered and make sure you can log in. If an old web designer or a relative registered it, get access now, because connecting your domain is usually one of the last steps before going live.</li>
+<li><b>Your current website,</b> if you have one. Share the address so the team can see what is there and keep anything worth saving.</li>
+<li><b>Your Google Business Profile.</b> Confirm you are an owner or manager. You may want the new site linked from it once it is live.</li>
+</ol>
+<p>Never send passwords by plain text message or email. Ask your provider how they prefer to get access, and where possible add them as a user rather than sharing your own login.</p>
+
+<h2 id="launch">How should you get ready for the launch call?</h2>
+<p>Most done for you builds end with a review, where you see the site and ask for changes. Block the time and treat it like a job walkthrough:</p>
+<ul>
+<li><b>Open the site on your phone,</b> since that is how most customers will see it.</li>
+<li><b>Tap the call button</b> and submit the form yourself to confirm both work.</li>
+<li><b>Read your services and towns out loud.</b> Wrong details are easy to miss when you skim.</li>
+<li><b>Have your domain login handy</b> so the site can go live on the call.</li>
+<li><b>Bring a short list of changes</b> rather than trying to remember them later.</li>
+</ul>
+<p>At SitesThatBook, the onboarding form takes about ten minutes, and anything you skip we cover on your launch call. Your site goes live 48 hours after the form, and the Launch plan is $349 setup plus $99 a month with no contracts. If you do not love the site on the launch call and we cannot fix it there, you get your setup fee back. See the full details on our <a href="/pricing">done for you website pricing</a> page, or <a href="{GET}">fill in the onboarding form</a> and send what you have today.</p>
+"""},
+{
  "slug":"lawn-care-website-design","date":"2026-12-25",
  "tag":"Website tips",
  "read":7,
