@@ -1,5 +1,98 @@
 POSTS = [
 {
+ "slug":"roofing-website-insurance-claims","date":"2026-12-30",
+ "tag":"Website tips",
+ "read":7,
+ "title":"Roofing Website Design for Insurance Claim Jobs",
+ "h1":"<em>Roofing website design</em> for insurance claim jobs",
+ "desc":"Roofing website design for insurance claim jobs: the page, form and wording that help homeowners with storm damage trust you and book an inspection.",
+ "answer":"To win insurance claim roofing jobs, your website needs one clear page that explains how a claim job works with your company, step by step, from the free inspection to the final invoice. Pair it with a short form that asks whether a claim is already filed, honest wording about what you can and cannot do for the homeowner, and proof that you are a local, licensed roofer. Homeowners who understand the process are far more likely to call.",
+ "toc":[("why","Why do insurance claim jobs need their own roofing website design?"),("page","What should an insurance claim page on a roofing website include?"),("steps","How do you explain the claim process without overpromising?"),("lines","What should a roofing website never say about insurance claims?"),("form","How should the request form work for claim jobs?"),("trust","How do you build trust with homeowners who are filing a claim?"),("search","How do insurance claim pages help you show up in local search?")],
+ "faqs":[("Should a roofer say they work directly with insurance companies?","Only say what is true and allowed in your state. Many roofers can truthfully say they meet the adjuster on site, provide photos and measurements, and bill based on the approved scope. Avoid wording that suggests you represent the homeowner in the claim or can get it approved, since some states limit that to licensed public adjusters. When in doubt, describe the specific steps you take rather than making a broad promise."),
+  ("Do I need a separate page for insurance claims if I already have a storm damage page?","It usually helps. A storm damage page speaks to homeowners in the first hours after a storm, when they want someone to look at their roof. An insurance claim page answers the next round of questions: what the inspection report includes, how the adjuster meeting works, and who pays for what. Linking the two pages together lets each one do its job without becoming too long.")],
+ "body":"""
+<p>Insurance work can be some of the best business a roofing company gets. The job sizes are larger, homeowners are motivated, and one storm can fill your schedule for weeks. But claim jobs come with a problem most retail jobs do not have: the homeowner is nervous. They are dealing with an insurance company, a deductible and possibly a door knocker they do not trust. Good roofing website design for insurance claim jobs answers those worries before the homeowner ever picks up the phone. This guide covers the page, the wording and the form that turn claim visitors into booked inspections.</p>
+<p>If you have not set up the basics yet, start with our post on <a href="/blog/roofing-website-storm-season">roofing website must haves for storm season</a>. This post goes one step further and focuses on the homeowner who is already thinking about a claim.</p>
+
+<h2 id="why">Why do insurance claim jobs need their own roofing website design?</h2>
+<p>A homeowner shopping for a new roof out of pocket mostly wants to know price, quality and timing. A homeowner with storm damage has a different list of questions:</p>
+<ul>
+<li>Is the damage bad enough to file a claim at all?</li>
+<li>Will a roofer help me understand what the adjuster is looking at?</li>
+<li>What do I pay, and what does insurance pay?</li>
+<li>Is this company local, or will they disappear after the check clears?</li>
+</ul>
+<p>A general services page rarely answers these. When the answers are missing, homeowners either call several roofers to ask the same questions or sign with whoever knocks on the door first. A page built around the claim process lets you be the company that explained it clearly, and that clarity is often what wins the job.</p>
+
+<h2 id="page">What should an insurance claim page on a roofing website include?</h2>
+<p>Give insurance claim work its own page, linked from your storm damage page, your roof replacement page and your main menu. On that page, cover these parts in plain words:</p>
+<ol>
+<li><b>A headline that names the job and the area.</b> Something like "Roof insurance claim inspections in [your county]." Homeowners and Google both need to know what the page is about in one line.</li>
+<li><b>A short opening that says who the page is for.</b> For example: "If hail or wind damaged your roof and you are thinking about filing a claim, here is how we help."</li>
+<li><b>Your process, step by step.</b> The single most useful part of the page. More on this below.</li>
+<li><b>What your inspection report includes.</b> Photos, measurements, notes on the damage you found. Homeowners like knowing they will have something in hand.</li>
+<li><b>A clear explanation of the deductible.</b> The homeowner pays their deductible. Say it plainly so nobody is surprised.</li>
+<li><b>Real photos of your own storm repairs,</b> with the town in the caption.</li>
+<li><b>A short FAQ</b> answering the questions you hear most often on the phone.</li>
+<li><b>A call button and a short form</b> near the top and again at the bottom.</li>
+</ol>
+<h2 id="steps">How do you explain the claim process without overpromising?</h2>
+<p>Describe what you actually do, in order, and stop there. A simple version might look like this:</p>
+<ol>
+<li><b>Free roof inspection.</b> We check the roof, gutters and vents and take photos of any damage.</li>
+<li><b>Honest recommendation.</b> We tell you whether we see storm damage worth showing your insurance company, or whether a repair makes more sense.</li>
+<li><b>You decide whether to file.</b> The claim is between you and your insurance company.</li>
+<li><b>Adjuster visit.</b> If you file, we can be on site when the adjuster inspects so we can point out what we found.</li>
+<li><b>Approved scope and contract.</b> Once you have your insurance paperwork, we go over it with you and put the work in writing.</li>
+<li><b>Install and final paperwork.</b> We complete the job and provide the documents your insurance company asks for.</li>
+</ol>
+<p>Notice what this list avoids. It does not promise approval, a dollar amount or a free roof. Those outcomes depend on the policy and the adjuster, not on you. The honest version builds more trust.</p>
+
+<h2 id="lines">What should a roofing website never say about insurance claims?</h2>
+<p>Claim work has rules, and they differ from state to state. Before you publish your page, check your state's rules or ask an attorney who works with contractors. In general, stay away from wording like this:</p>
+<ul>
+<li><b>"We will get your claim approved."</b> You cannot control that, and the promise can backfire.</li>
+<li><b>"We cover your deductible" or "No out of pocket cost."</b> Several states restrict offers to waive, rebate or pay a homeowner's deductible.</li>
+<li><b>"We handle your claim for you" or "We negotiate with your insurance company."</b> In some states, acting on the homeowner's behalf in a claim is limited to licensed public adjusters.</li>
+<li><b>"Free roof."</b> A homeowner's roof is paid for through their policy and their deductible. Calling it free misleads people.</li>
+</ul>
+<p>Safer wording describes your actions: "We document the damage," "We meet the adjuster on site at your request," "We explain your scope of work in plain language." That is accurate and still persuasive.</p>
+
+<h2 id="form">How should the request form work for claim jobs?</h2>
+<p>A claim visitor is in a different spot than a retail visitor, so your form should sort them quickly without becoming long. A few smart fields do the job:</p>
+<ul>
+<li><b>Name, phone and address.</b> The address tells you right away whether the home is in your service area.</li>
+<li><b>"Have you filed a claim yet?"</b> with three choices: not yet, filed, or adjuster already came out. Each one calls for a different conversation.</li>
+<li><b>"Is water coming in right now?"</b> so active leaks get a call first.</li>
+<li><b>An optional photo upload.</b> A picture of the ceiling stain or missing shingles helps you prioritize.</li>
+</ul>
+<p>Skip fields like policy numbers or insurance company names on the first form. They slow people down, and you can collect them after the inspection. On the thank you message, say what happens next and roughly when you will call.</p>
+
+<h2 id="trust">How do you build trust with homeowners who are filing a claim?</h2>
+<p>After a storm, homeowners hear warnings about out of town crews from neighbors, the news and sometimes their own insurance company. Your site should make it obvious that you are local and accountable. Place these near the top of your claim page:</p>
+<ul>
+<li>Your license number and proof of insurance, where your state requires them.</li>
+<li>Your local address or home base and how long you have worked in the area.</li>
+<li>Real Google reviews from local homeowners, especially ones that mention storm or insurance work.</li>
+<li>Your workmanship warranty, explained in plain words.</li>
+<li>Photos of your own crew and trucks, not stock images.</li>
+</ul>
+<p>A short line such as "We will never ask you to sign anything before you understand your insurance paperwork" also goes a long way. Only write it if it is true for your company.</p>
+<p>These same trust signals help every page on your site. Our <a href="/roofing-websites">roofing website design</a> page shows how we build them into the home page, service pages and storm pages together.</p>
+
+<h2 id="search">How do insurance claim pages help you show up in local search?</h2>
+<p>Homeowners search for things like "roof insurance claim help near me" or "hail damage roof inspection" plus their town. A dedicated page with a clear title, your service area in plain text and genuinely useful answers gives Google a reason to show you for those searches. A few habits help:</p>
+<ul>
+<li>Use the phrase "roof insurance claim" naturally in the page title, the headline and one heading.</li>
+<li>List the towns and counties you serve on the page.</li>
+<li>Link to the page from your Google Business Profile posts after a storm.</li>
+<li>Keep your business name, address and phone number the same everywhere.</li>
+</ul>
+<p>Pages like this work best alongside strong <a href="/local-seo-for-contractors">local SEO for contractors</a>, since many storm searches start on the map rather than in the regular results.</p>
+<p>If you want a roofing site with insurance claim and storm pages built in, SitesThatBook can set it up for you. The Launch plan is $349 setup plus $99 a month with no contracts, and your site goes live 48 hours after you fill in the onboarding form. Add Get Found for $149 a month if you want ongoing local search help. If you do not love the site on the launch call and we cannot fix it on the call, you get your setup fee back. <a href="{GET}">Get started here</a>.</p>
+"""
+},
+{
  "slug":"prepare-for-done-for-you-website","date":"2026-12-28",
  "tag":"Website tips",
  "read":7,
