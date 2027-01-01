@@ -62,10 +62,10 @@ When fewer than 5 unchecked topics remain, the agent adds 10 new ones at the bot
 - [x] Lawn Care Website Design That Wins Recurring Customers (lawn-care-website-design) 2026-12-25
 - [x] What to Prepare Before Your Done for You Website Build (prepare-for-done-for-you-website) 2026-12-28
 - [x] Roofing Website Design for Insurance Claim Jobs (roofing-website-insurance-claims) 2026-12-30
+- [x] Pest Control Website Design: What Homeowners Look For (pest-control-website-homeowners) 2027-01-01
 
 ## Up next
 <!-- Topics below the line were picked from OpenSEO keyword research (US, 2026-11-28): low difficulty (KD 0 to 3) with real search volume, plus Search Console queries already showing impressions. Write these first, in order. -->
-- [ ] Pest Control Website Design: What Homeowners Look For | K4 | target: contractor website design | link: /pest-control-websites
 - [ ] Plumbing Website Design for Water Heater Replacement Jobs | K1 | target: plumbing website design | link: /plumber-websites
 - [ ] Contractor Website Cost: Questions to Ask Before You Sign | K9 | target: contractor website cost | link: /pricing
 - [ ] HVAC Website Design for Heat Pump Installation Leads | K2 | target: hvac website design | link: /hvac-websites

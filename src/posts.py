@@ -1,5 +1,85 @@
 POSTS = [
 {
+ "slug":"pest-control-website-homeowners","date":"2027-01-01",
+ "tag":"Website tips",
+ "read":6,
+ "title":"Pest Control Website Design: What Homeowners Look For",
+ "h1":"Pest control <em>contractor website design</em>: what homeowners look for",
+ "desc":"Contractor website design for pest control: what homeowners check before they call, from pet safety answers to plan pricing and proof you are licensed.",
+ "answer":"Homeowners looking at a pest control website want four things fast: proof you treat their exact pest, a plain answer about safety for kids and pets, a clear idea of what happens and what it costs, and a quick way to book. Good contractor website design puts those answers on the first screen and on every pest page, then backs them up with a license number, real reviews and local photos.",
+ "toc":[("mindset","What is a homeowner thinking when they land on a pest control website?"),("pest","Why do homeowners look for their exact pest first?"),("safety","How should a pest control website answer safety questions?"),("cost","What do homeowners want to know about price and plans?"),("trust","What proof makes homeowners trust a pest control company online?"),("booking","How does contractor website design make booking easy for pest control?")],
+ "faqs":[("Should a pest control website show prices?","You do not need a full price list, but homeowners respond well to some guidance. Many companies show a starting price for a first visit or explain what a typical quarterly plan includes and how billing works. If your pricing depends on the size of the home and the pest, say that plainly and explain what the free inspection or quote covers, so the visitor knows what to expect when they call."),
+  ("What should a pest control website say about chemicals?","Be specific and honest. Explain what you treat with in general terms, where you apply it, whether people and pets need to leave or stay off treated areas, and for how long. Follow the product labels and your state's rules, and avoid blanket claims like \"100% safe\" or \"non-toxic\" unless you can back them up. Clear, practical answers build more trust than big promises.")],
+ "body":"""
+<p>Nobody browses pest control websites for fun. Someone just found droppings in the pantry, a line of ants on the counter or wings on the windowsill, and they want it handled. That urgency shapes what they look for when they land on your site. Good contractor website design for a pest control company is built around those first few seconds: the homeowner should see their problem, their worries and their next step without digging. This guide walks through what homeowners actually check before they call, and how to put it on your site.</p>
+<p>If you want the full page by page breakdown of a pest site, our <a href="/pest-control-websites">pest control website design</a> page covers the structure we build. This post focuses on the homeowner's side of the screen.</p>
+
+<h2 id="mindset">What is a homeowner thinking when they land on a pest control website?</h2>
+<p>Most pest control visitors arrive with a mix of disgust, worry and impatience. In their head, the questions usually run in this order:</p>
+<ol>
+<li>Do these people deal with my pest?</li>
+<li>Is the treatment safe for my kids and my dog?</li>
+<li>How soon can someone come out?</li>
+<li>What is this going to cost, and am I signing up for something forever?</li>
+<li>Are they legit, or is this some random guy with a sprayer?</li>
+</ol>
+<p>Your site does not have to answer every detail, but it does need to answer these in roughly this order. When one is missing, the visitor hits the back button and tries the next company in the search results. Pest control is a crowded search, so you rarely get a second look.</p>
+
+<h2 id="pest">Why do homeowners look for their exact pest first?</h2>
+<p>People do not search for "pest control services." They search for "mice in walls," "termite inspection" or "bed bug treatment" plus their town. When they land on your site, they scan for that word. If your home page says "we handle all your pest needs" and nothing else, they cannot tell whether you do termites or only spray for bugs.</p>
+<p>A few habits help homeowners find their pest in seconds:</p>
+<ul>
+<li><b>Name each pest on the home page.</b> A simple row of options like ants, roaches, rodents, termites, bed bugs, mosquitoes and wildlife, each linking to its own section or page.</li>
+<li><b>Say what is different about each one.</b> Rodent work usually means finding and sealing entry points. Termite work usually starts with an inspection. Bed bug work often involves prep by the homeowner. One or two sentences per pest shows you know the job.</li>
+<li><b>Be honest about what you do not handle.</b> If you refer out wildlife or do not do fumigation, say so. It saves you bad calls and makes the rest of the page more believable.</li>
+</ul>
+<p>Separate pest sections also help you show up in search, because each one gives Google a clear page to match to a specific search. That is the same idea behind strong <a href="/local-seo-for-contractors">local SEO for contractors</a> in every trade.</p>
+
+<h2 id="safety">How should a pest control website answer safety questions?</h2>
+<p>Safety is the question homeowners most want answered and the one many pest sites bury. Parents and pet owners are worried about what is being sprayed in their home, and some will not call at all if the site gives them no answer.</p>
+<p>Put a short safety section on the home page and on every pest page. Cover:</p>
+<ul>
+<li><b>Where you treat.</b> Inside, outside, baseboards, cracks, the foundation, the yard.</li>
+<li><b>What the family does during and after.</b> Whether people and pets need to leave, stay out of certain rooms or stay off the lawn, and for roughly how long.</li>
+<li><b>How you choose products.</b> For example, that you use products labeled for the pest and the area, and follow the label.</li>
+<li><b>Options for sensitive homes.</b> If you offer lower impact approaches or exterior only service, mention them.</li>
+</ul>
+<p>Keep the wording factual. Avoid phrases like "completely safe" or "chemical free" unless they are literally true for what you do. A calm, specific answer reassures people far more than a big promise, and it keeps you on the right side of your state's rules.</p>
+
+<h2 id="cost">What do homeowners want to know about price and plans?</h2>
+<p>Pest control is one of the few home services where many customers end up on a recurring plan. Homeowners know this, and some are wary of getting locked into something. Your site should make the money side feel simple.</p>
+<ul>
+<li><b>Explain the first visit.</b> Is the inspection free? Is there a one time treatment option? What happens on that first visit?</li>
+<li><b>Explain the plan in plain words.</b> How often you come, what is included between visits, and whether callbacks for the covered pests are free.</li>
+<li><b>Say how billing and canceling work.</b> Monthly or per visit, and what it takes to stop. If there is no long contract, say it clearly.</li>
+<li><b>Give some price guidance if you can.</b> A starting price for a first service or a "plans from" line helps people decide to call. If you cannot, explain what the quote depends on.</li>
+</ul>
+<p>A short comparison of a one time service and a protection plan, side by side, often answers most of the calls you would otherwise get asking "how does this work?"</p>
+
+<h2 id="trust">What proof makes homeowners trust a pest control company online?</h2>
+<p>Pest control happens inside someone's home, often in bedrooms, kitchens and crawl spaces. Homeowners want to know who is coming. The trust signals that matter most are simple:</p>
+<ul>
+<li><b>Your license number,</b> where your state issues one, shown on the site and in the footer.</li>
+<li><b>Real reviews from local customers,</b> ideally ones that mention a specific pest or the technician by name. Pull them from your Google Business Profile rather than writing your own.</li>
+<li><b>Photos of your actual technicians, trucks and uniforms.</b> Stock photos of a person in a hazmat suit do the opposite of what you want.</li>
+<li><b>Your service area in plain text,</b> listing the towns you cover, so people know you are local.</li>
+<li><b>Your guarantee, explained honestly.</b> What happens if pests come back between visits, in one or two sentences.</li>
+</ul>
+<p>None of these need fancy design. They just need to be easy to find, near the top of the home page and close to every call button.</p>
+
+<h2 id="booking">How does contractor website design make booking easy for pest control?</h2>
+<p>Once a homeowner trusts you, the last step should take seconds. Good contractor website design removes friction here:</p>
+<ol>
+<li><b>A tap to call button</b> at the top of every page on mobile, since most pest searches happen on a phone.</li>
+<li><b>A short inspection form</b> asking for name, phone, address and which pest they are seeing. An optional photo upload helps with bugs that are hard to describe.</li>
+<li><b>A clear promise about timing,</b> such as when you call back or whether same day visits are possible. Only say what you can keep.</li>
+<li><b>A thank you message that says what happens next,</b> so the homeowner does not keep calling other companies while they wait.</li>
+</ol>
+<p>Recurring service customers are also easier to book online than most trades, because the first visit is fairly standard. If your scheduling software supports it, linking a booking option from your pest pages can pick up people who would rather not make a call.</p>
+<p>The same principles apply to every home service trade, and our <a href="/home-service-website-design">contractor website design</a> page explains how we build them into each site. If you want a pest control site built around what homeowners look for, SitesThatBook can do it for you. The Launch plan is $349 setup plus $99 a month with no contracts, and your site goes live 48 hours after you fill in the onboarding form. Add Get Found for $149 a month for ongoing local search help. If you do not love the site on the launch call and we cannot fix it on the call, you get your setup fee back. <a href="{GET}">Get started here</a>.</p>
+"""
+},
+{
  "slug":"roofing-website-insurance-claims","date":"2026-12-30",
  "tag":"Website tips",
  "read":7,
